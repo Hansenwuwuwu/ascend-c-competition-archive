@@ -7,7 +7,7 @@
 
 ## 1. 审阅口径与来源
 
-题目契约采用 [`SPEC_CONTRACTS.md` 的 05 条目](../SPEC_CONTRACTS.md)：FP16 输入/权重/偏置，`Y = SiLU(XW1ᵀ+b1) * (XW2ᵀ+b2)`；隐藏点的 `M,d` 采用项目已冻结的 [`hidden-case-shapes.md`](../../../../../../whatcursordone/hidden-case-shapes.md)。代码行号均相对于各 ZIP 的 `code/` 路径。
+题目契约采用 [`SPEC_CONTRACTS.md` 的 05 条目](../SPEC_CONTRACTS.md)：FP16 输入/权重/偏置，`Y = SiLU(XW1ᵀ+b1) * (XW2ᵀ+b2)`；隐藏点的 `M,d` 采用项目已冻结的 `hidden-case-shapes.md`（本地资料，未随仓库发布）。代码行号均相对于各 ZIP 的 `code/` 路径。
 
 原包 SHA-256：
 
