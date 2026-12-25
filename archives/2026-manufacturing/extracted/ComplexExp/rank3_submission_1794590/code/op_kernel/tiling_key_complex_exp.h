@@ -1,0 +1,24 @@
+#pragma once
+
+#include "ascendc/host_api/tiling/template_argument.h"
+
+ASCENDC_TPL_ARGS_DECL(ComplexExp,
+    ASCENDC_TPL_DATATYPE_DECL(DT_X, C_DT_FLOAT16, C_DT_FLOAT, C_DT_COMPLEX64),
+    ASCENDC_TPL_UINT_DECL(MODE, 3, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 4, 5, 6, 7),
+);
+
+// 18-kernel 3-bit MODE (opParaSize=32): exact v86 c1..c8 + 344B f16/f32 small + c64 0/1/2(1K=2)/3 ALL 4K=1!
+ASCENDC_TPL_SEL(
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_DATATYPE_SEL(DT_X, C_DT_FLOAT16),
+        ASCENDC_TPL_UINT_SEL(MODE, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 6, 4, 7, 5),
+    ),
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_DATATYPE_SEL(DT_X, C_DT_FLOAT),
+        ASCENDC_TPL_UINT_SEL(MODE, ASCENDC_TPL_UI_LIST, 0, 1, 3, 2, 4),
+    ),
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_DATATYPE_SEL(DT_X, C_DT_COMPLEX64),
+        ASCENDC_TPL_UINT_SEL(MODE, ASCENDC_TPL_UI_LIST, 0, 1, 2, 4, 3),
+    ),
+);

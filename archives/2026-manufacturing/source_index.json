@@ -1,0 +1,4412 @@
+[
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_host/ball_query.cpp",
+    "bytes": 10980,
+    "lines": 245,
+    "sha256": "0b4ba718d0b4e9b37fa89279f430929c86d9b6ec45f502928160dab1a7dd7dc4",
+    "entry_line": 39
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_kernel/ball_query.cpp",
+    "bytes": 110710,
+    "lines": 2086,
+    "sha256": "dd61003c4f00a72668ef57e955cf945bab80b03975bfa0e78d3221f66b018e75",
+    "entry_line": 2064
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_kernel/ball_query_tiling.h",
+    "bytes": 1007,
+    "lines": 25,
+    "sha256": "00977348984b7017a3ae7d2125fa24f572a581e2d196b42d20bdeffa112a09ce"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 1,
+    "submission_id": "1788131",
+    "path": "extracted/BallQuery/rank1_submission_1788131/code/op_kernel/tiling_key_ball_query.h",
+    "bytes": 2171,
+    "lines": 59,
+    "sha256": "4691541beb1469e099635d0fa9de43359ab8c1e45d3c644158390c4dd44956d2"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_host/ball_query.cpp",
+    "bytes": 6153,
+    "lines": 157,
+    "sha256": "c10d9429cf8eb141f5d9cc15a899a73ee79300121ffb84d698d31dc1708200d8",
+    "entry_line": 10
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_kernel/ball_query.cpp",
+    "bytes": 175653,
+    "lines": 3436,
+    "sha256": "b7e21421a7ce7f4157a767a78df4ef2ad3aa47d3413212b809c47ca998fabee3",
+    "entry_line": 3400
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_kernel/ball_query_tiling.h",
+    "bytes": 237,
+    "lines": 14,
+    "sha256": "b22387322b8479e9214da757e10b6014c1407ec01a510a02a22a469ae59c2bad"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 2,
+    "submission_id": "1809062",
+    "path": "extracted/BallQuery/rank2_submission_1809062/code/op_kernel/tiling_key_ball_query.h",
+    "bytes": 579,
+    "lines": 14,
+    "sha256": "6d1f746be4971b091c3d6aa7ffa0d027b70e0a14f986ec48f45c99782ebf33fd"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_host/ball_query.cpp",
+    "bytes": 10141,
+    "lines": 230,
+    "sha256": "cf55d224e36967fb9a40a287520b6eab3090bb7d5b37ec236e979c548cce6063",
+    "entry_line": 13
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_kernel/ball_query.cpp",
+    "bytes": 238125,
+    "lines": 4770,
+    "sha256": "aa90696fc750c5ab8baac452d4495648fd0fc8e4276cb5eba81e4280d6014a2a",
+    "entry_line": 4710
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_kernel/ball_query_tiling.h",
+    "bytes": 326,
+    "lines": 13,
+    "sha256": "ea98c43a77644e26c6b7a8d3dfb0739de2a7e2d94fc17fc4c27a3ebcc51849c7"
+  },
+  {
+    "operator": "BallQuery",
+    "rank": 3,
+    "submission_id": "1814911",
+    "path": "extracted/BallQuery/rank3_submission_1814911/code/op_kernel/tiling_key_ball_query.h",
+    "bytes": 614,
+    "lines": 20,
+    "sha256": "5fd07f2204092d21456dd374515ba52deb9d66d40cea83dcb3183778d262a9f9"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_host/furthest_point_sample.cpp",
+    "bytes": 18077,
+    "lines": 482,
+    "sha256": "c52526eec7e4c7e7ff49e1ce3a22541248aaac161ea691e26799479aa53a741b",
+    "entry_line": 355
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_kernel/fps_finals18_hidden.h",
+    "bytes": 259670,
+    "lines": 5459,
+    "sha256": "e4b6d1c776d94a746e97ad228de54d20ce8c75ffa577b277335fc3198a1b2ded"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_kernel/furthest_point_sample.cpp",
+    "bytes": 271366,
+    "lines": 6367,
+    "sha256": "069ac99144f47ad6fe958382e46a7df48985f7289a8ae9d7f13cd961da9afc82",
+    "entry_line": 6270
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_kernel/furthest_point_sample_tiling.h",
+    "bytes": 724,
+    "lines": 26,
+    "sha256": "3da1f84ce1bacfedb101ac1bbb8c24e7a57132dd4eb2fc448097bc44d41fbed0"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 1,
+    "submission_id": "1816271",
+    "path": "extracted/FurthestPointSample/rank1_submission_1816271/code/op_kernel/tiling_key_furthest_point_sample.h",
+    "bytes": 2029,
+    "lines": 42,
+    "sha256": "2fc47bc99b346fe4eba85e14ae164617a83ff3c4861670ab4e5ef0356691ac17"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_host/furthest_point_sample.cpp",
+    "bytes": 5039,
+    "lines": 120,
+    "sha256": "28e15ad055d81e2c23096f5a3d4a969eee4d6398f0d1cb5654146e460d5bfadf",
+    "entry_line": 26
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_kernel/furthest_point_sample.cpp",
+    "bytes": 179787,
+    "lines": 2875,
+    "sha256": "7e088a8ae97cffd831b15c13d24474f34d4a1eacccd3a131315144640b345f25",
+    "entry_line": 2824
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_kernel/furthest_point_sample_tiling.h",
+    "bytes": 155,
+    "lines": 9,
+    "sha256": "3e3b277d7a83c1ad241ca99f3fe3603a8be2d4e4b393785c2ad0f8609f96be92"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 2,
+    "submission_id": "1816459",
+    "path": "extracted/FurthestPointSample/rank2_submission_1816459/code/op_kernel/tiling_key_furthest_point_sample.h",
+    "bytes": 489,
+    "lines": 14,
+    "sha256": "4ea9ae6627956d249cbb9d5edf6aa79be20bd44fbcdc21b01dc904b3b14bc267"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_host/furthest_point_sample.cpp",
+    "bytes": 3760,
+    "lines": 108,
+    "sha256": "00759bc315032f2c5af05f9b2b9bb3d4a40ee797dfc5565fdbd37fcd1b836a84",
+    "entry_line": 8
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_kernel/furthest_point_sample.cpp",
+    "bytes": 400914,
+    "lines": 7855,
+    "sha256": "371f4cf1d1faed48e35a085b7093d1c0e70f04108e7f22fec7f242c8bd484f96",
+    "entry_line": 7731
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_kernel/furthest_point_sample_tiling.h",
+    "bytes": 94,
+    "lines": 3,
+    "sha256": "aa65dacae604ec95b22dfe3e779539c6ce7255c3424a738c78e5f7d6a74f96b7"
+  },
+  {
+    "operator": "FurthestPointSample",
+    "rank": 3,
+    "submission_id": "1817642",
+    "path": "extracted/FurthestPointSample/rank3_submission_1817642/code/op_kernel/tiling_key_furthest_point_sample.h",
+    "bytes": 1194,
+    "lines": 27,
+    "sha256": "f7a63cb6ce02c4d3d643139e0397dd89848f2b951a895e09552024efef7962b3"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_host/grid_cluster.cpp",
+    "bytes": 8399,
+    "lines": 187,
+    "sha256": "a9e14a52d552c0199076197a144a5bdd1c327ea945b9902e47a9383e0551ad62",
+    "entry_line": 9
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_kernel/grid_cluster.cpp",
+    "bytes": 126898,
+    "lines": 2250,
+    "sha256": "f5d74c05133534027a6ae2cbf93bdd48aaaef7e6b04f1e644d3d0bdd375fec83",
+    "entry_line": 2134
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_kernel/grid_cluster_tiling.h",
+    "bytes": 479,
+    "lines": 26,
+    "sha256": "238a4aaaf315c94d3a035809abd40b26e10fd90e6992d94863a0b1d9fdf17486"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 1,
+    "submission_id": "1817360",
+    "path": "extracted/GridCluster/rank1_submission_1817360/code/op_kernel/tiling_key_grid_cluster.h",
+    "bytes": 3390,
+    "lines": 33,
+    "sha256": "e0ba12c6f45a2b2c2746c13e3ea25abd741fb8ab70aa7ad7712d50a39fa81fa6"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_host/grid_cluster.cpp",
+    "bytes": 9101,
+    "lines": 226,
+    "sha256": "495673d4e9f16a9ba4d64b558d42c9859cdf7362b1dfb5846ff159171c788be4",
+    "entry_line": 13
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_kernel/grid_cluster.cpp",
+    "bytes": 160605,
+    "lines": 3068,
+    "sha256": "21b07763f38961bbd3c3d9bf85d21de9d3e79c0447dc2cc19541b1bca4ff59de",
+    "entry_line": 3008
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_kernel/grid_cluster_tiling.h",
+    "bytes": 207,
+    "lines": 9,
+    "sha256": "c682cf08b093d3a8d47b5fcf1aebe9c2d2b16e47b0a6943fac51d096d51f1c14"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 2,
+    "submission_id": "1810223",
+    "path": "extracted/GridCluster/rank2_submission_1810223/code/op_kernel/tiling_key_grid_cluster.h",
+    "bytes": 1497,
+    "lines": 37,
+    "sha256": "a0edfe44ebbb757f7f88e95bbc7eac98422d36faf43b9c78e7ffd2da97b0a765"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_host/grid_cluster.cpp",
+    "bytes": 8533,
+    "lines": 210,
+    "sha256": "624892c05ea3e6060e5801ca3ac4952041ce63c68a53338c0cf6b1af5dbbb52e",
+    "entry_line": 114
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_kernel/grid_cluster.cpp",
+    "bytes": 141369,
+    "lines": 2719,
+    "sha256": "a07fc7ebc48e000c579cb54d45fd403483878ac0c0cda50b229ffe86924f9f00",
+    "entry_line": 2659
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_kernel/grid_cluster_tiling.h",
+    "bytes": 742,
+    "lines": 15,
+    "sha256": "3317e12c6abed3241c66ae9f5b4257837cdfc1abf70aa9bcd7d09faa96b24116"
+  },
+  {
+    "operator": "GridCluster",
+    "rank": 3,
+    "submission_id": "1813992",
+    "path": "extracted/GridCluster/rank3_submission_1813992/code/op_kernel/tiling_key_grid_cluster.h",
+    "bytes": 1377,
+    "lines": 36,
+    "sha256": "72c876ac2b634d9bfa41b5a8545672f36031a1b8f2ea1a743333ed160c9a1bb2"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_host/radius.cpp",
+    "bytes": 20771,
+    "lines": 424,
+    "sha256": "ee675e8f2c1e71735621fb08a9db172cd7a5f23f307fd374d731ce6a3ef7612f",
+    "entry_line": 64
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius.cpp",
+    "bytes": 5464,
+    "lines": 110,
+    "sha256": "146f8580c0c7b08bd1efa8f3d6198396d691bb04b740686ab4ba1ee0321e9ad4",
+    "entry_line": 22
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_batch.h",
+    "bytes": 4183,
+    "lines": 99,
+    "sha256": "e1e41f8fbe774c29affdc22a149019bc20a25b745d809b700b319940206ba18a"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_batch_ptr.h",
+    "bytes": 2765,
+    "lines": 67,
+    "sha256": "e644b06f6d712821abe3d915a0c46c257f69c8a92cc9d4cd93763c6b26d82b1e"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_brick.h",
+    "bytes": 132565,
+    "lines": 2677,
+    "sha256": "86742c69d3e6ae3ed3ec24351f428da215fbfc7a1c2ec45d18da2847e793124b"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_early.h",
+    "bytes": 85413,
+    "lines": 1701,
+    "sha256": "0b6f48b8586f0f26c7292801689a2a9b42aa57fac90833cbe42378546eb44272"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_general.h",
+    "bytes": 38936,
+    "lines": 800,
+    "sha256": "cbba40e010d6b5d97397ea421762f74ac74dd6057f1aeeff74396e27a90bb9b8"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_mb3d.h",
+    "bytes": 92785,
+    "lines": 1854,
+    "sha256": "4f1513dc67dfeeaa2d3ee0c791520ec306d470fbb6ec4ef15a19d21cb4f62bb7"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_prodhalo_wide.h",
+    "bytes": 99625,
+    "lines": 1933,
+    "sha256": "cdd121abf688e259bbe08169a36a6b901045bf6b48615991da75425bd21dc37f"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_pull_fp16.h",
+    "bytes": 91403,
+    "lines": 1771,
+    "sha256": "45ce60fdaac4c6957f5da6d55c20a5f6392881db686a9fb02aa87b661845f66f"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_pull_wide.h",
+    "bytes": 80374,
+    "lines": 1566,
+    "sha256": "bdb87c99cbf1b36c5749d76e495366af8bb64be7108f6d3e42e713b152d92a51"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_resident.h",
+    "bytes": 41559,
+    "lines": 839,
+    "sha256": "bec82a81ab52ceb8cd74e19eabfd25a4a9637acda1fdce8f72497dbfb3c6eef7"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_small.h",
+    "bytes": 79474,
+    "lines": 1581,
+    "sha256": "19114bb0ea02754b6ea695214fee3c9711356061582955ffeb3116d9f4df3e3a"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_staged.h",
+    "bytes": 167647,
+    "lines": 3084,
+    "sha256": "34580ef8bc4af49281f3284c2b445bf1a36cd2c5940037f2cd5964931d4327bf"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_tiling.h",
+    "bytes": 5187,
+    "lines": 159,
+    "sha256": "65c312ba6349202196b68610bf175291f286e563aed347dabb5d21866325294c"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/radius_wide_rows.h",
+    "bytes": 14570,
+    "lines": 318,
+    "sha256": "f325827cc116c77063a01bef54d47db80f96654cde31fd0cdee1cd9bb38295eb"
+  },
+  {
+    "operator": "Radius",
+    "rank": 1,
+    "submission_id": "1816765",
+    "path": "extracted/Radius/rank1_submission_1816765/code/op_kernel/tiling_key_radius.h",
+    "bytes": 1576,
+    "lines": 41,
+    "sha256": "8f1644ba8a20d6543ae775e2500fda1669572461dbc640e8af057057dfd4e6c1"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_host/radius.cpp",
+    "bytes": 13050,
+    "lines": 295,
+    "sha256": "581225b9e71036ff0cb10871160ba2ee1b18b3f7f2f2ac3b3e95069c09fdd8a4",
+    "entry_line": 58
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/radius.cpp",
+    "bytes": 353416,
+    "lines": 6725,
+    "sha256": "b72dbbfd7ee9c71bbee99303d47d05a87dbcb1daa9712a200536be744237acc2",
+    "entry_line": 6640
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/radius_smallm3d.h",
+    "bytes": 81199,
+    "lines": 1621,
+    "sha256": "8d6448f926e6377ed5d8ec50aa58679d0efd90474ce52f606664f4d19698d006"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/radius_tc6_tier32.h",
+    "bytes": 55886,
+    "lines": 1016,
+    "sha256": "1dcdede737cdbbec41b4a368a2612fd280dfc0eda24afffb98be1825864e531d"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/radius_tiling.h",
+    "bytes": 645,
+    "lines": 15,
+    "sha256": "1d8d460a2608172c899ce3988816e77d03a6ca0c1d9d0558476ff89595fcf2d1"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/radius_unif3d_bitmap.h",
+    "bytes": 133509,
+    "lines": 2489,
+    "sha256": "d0eed903a000ae1d26f57b16418e8c970279a0dada46bb337f0c815855502449"
+  },
+  {
+    "operator": "Radius",
+    "rank": 2,
+    "submission_id": "1811106",
+    "path": "extracted/Radius/rank2_submission_1811106/code/op_kernel/tiling_key_radius.h",
+    "bytes": 1884,
+    "lines": 39,
+    "sha256": "8fa9c6769f84efb2d4fd1dc29601bc144fb6946e198cf5a73ea9e669037917e7"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_host/radius.cpp",
+    "bytes": 18672,
+    "lines": 414,
+    "sha256": "6d5d9d75204b67c86747c72482fe549ccc1eb92aae2ee8522da742bd7cf424b1",
+    "entry_line": 25
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius.cpp",
+    "bytes": 481434,
+    "lines": 7390,
+    "sha256": "86816688ef8bf71aee6cc6e988e952be8b6ee59cd390b19cb720dce77bb830aa",
+    "entry_line": 7068
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_grid_2d_k4.h",
+    "bytes": 62812,
+    "lines": 1044,
+    "sha256": "724d4aec4c95ce6c28931f1a188c67af6b9a2e5a8c490df7534f3ddfdf6dbb14"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_grid_3d_k16.h",
+    "bytes": 62628,
+    "lines": 1025,
+    "sha256": "c9bb38372a05a84157aabfe78842966077c53a87d6ee8b58780a0d8dc5929dae"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_grid_3d_k8.h",
+    "bytes": 112093,
+    "lines": 1742,
+    "sha256": "7e1053ba57cde8c272a3f9b4378c52b3bf2b96dc3c4e0e811c64997b908a9518"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_resident_2d_f16.h",
+    "bytes": 17727,
+    "lines": 314,
+    "sha256": "2d845240e83db99f2cc334b77fb92063ea14eb6b3a42e1c05639887b4d23e3b6"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_resident_3d_f16.h",
+    "bytes": 11332,
+    "lines": 191,
+    "sha256": "0c7833a096b99739b81943609c305c0335a24ca8317640765d2e2eb495cb594a"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_resident_3d_gen_f16.h",
+    "bytes": 15246,
+    "lines": 276,
+    "sha256": "49e86b179387ab87575c96ab6ff0fbbace026ac558526eda7a48483ff6155b5c"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_resident_mb_3d_f16.h",
+    "bytes": 72870,
+    "lines": 1209,
+    "sha256": "be7a5fa6b8dc425a950b1e0a0c7f1e1a75730e052f2abed9ab0205c03d1bf791"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_tiling.h",
+    "bytes": 325,
+    "lines": 16,
+    "sha256": "dcf6cd43de21da4702f922f35d16b5977a618f12d6735cc70e6a194f0d987333"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/radius_zero_r.h",
+    "bytes": 2263,
+    "lines": 55,
+    "sha256": "fa69bf3e1facb2d3dcd9c9324713f9086b032e0efc5a96eb1035f19c960f2073"
+  },
+  {
+    "operator": "Radius",
+    "rank": 3,
+    "submission_id": "1817896",
+    "path": "extracted/Radius/rank3_submission_1817896/code/op_kernel/tiling_key_radius.h",
+    "bytes": 1233,
+    "lines": 32,
+    "sha256": "746667d05a6724bf7a958ef549b43515c1de3743471ebca4cf501daf7acec46f"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_host/complex_abs.cpp",
+    "bytes": 6249,
+    "lines": 147,
+    "sha256": "44b641c6a310d0f27ef8f99b496b3c12c63d194bce253727d7adc101b2eed365",
+    "entry_line": 20
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/complex_abs.cpp",
+    "bytes": 15639,
+    "lines": 364,
+    "sha256": "7f1a9d2869e9b15b14436f62611e37e214feb38d070cc966bca3398f468a7caf",
+    "entry_line": 334
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/complex_abs_tiling.h",
+    "bytes": 127,
+    "lines": 8,
+    "sha256": "10df4e087b82acf9ca78be133841b86ec1b421512d2259342d9553979d574f0d"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 1,
+    "submission_id": "1793979",
+    "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/tiling_key_complex_abs.h",
+    "bytes": 204,
+    "lines": 8,
+    "sha256": "5563625e9cbe0384058400525c3420c78ccf1c6f155ddb2d665e10d160c1faeb"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_host/complex_abs.cpp",
+    "bytes": 5359,
+    "lines": 150,
+    "sha256": "43877f399e36ebc2d96b034daea9dd4df981d1ca925858a9dcb6c031a6b31b2f",
+    "entry_line": 41
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/complex_abs.cpp",
+    "bytes": 26741,
+    "lines": 550,
+    "sha256": "f8a206a4f120e807244179ba553cca86f2abbaec924519cfbb055d203df26e38",
+    "entry_line": 526
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/complex_abs_tiling.h",
+    "bytes": 633,
+    "lines": 20,
+    "sha256": "825cf0da6f0ef3ef708d3aa6d2e93467fbee26b8b938ee780452a7ceafe42cd8"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 2,
+    "submission_id": "1783913",
+    "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/tiling_key_complex_abs.h",
+    "bytes": 400,
+    "lines": 14,
+    "sha256": "cdc2fcf6cb4e04866f151cb54f5da27c7bb048ba1ca4adab20f35d10d159e349"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_host/complex_abs.cpp",
+    "bytes": 5740,
+    "lines": 120,
+    "sha256": "413a3e20aed5f9edc46717eb334bd8defa58b6744985fc8d4401ab1723d7f5c7",
+    "entry_line": 9
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/complex_abs.cpp",
+    "bytes": 13995,
+    "lines": 311,
+    "sha256": "57b76e4e76a2f3b425da6ef6ecc2fdbd9a9000b52cdcc9e72759a589d4e74381",
+    "entry_line": 281
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/complex_abs_tiling.h",
+    "bytes": 130,
+    "lines": 9,
+    "sha256": "bb568da02358f27d4ae3a363e6cc87eaaeea800dda1d120afc5a4ce9b673bc8d"
+  },
+  {
+    "operator": "ComplexAbs",
+    "rank": 3,
+    "submission_id": "1757502",
+    "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/tiling_key_complex_abs.h",
+    "bytes": 1217,
+    "lines": 16,
+    "sha256": "3d55528ac65c12cb42dd118ee5499e34d849888c80bb7ce8030a3ee9e05905df"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_host/complex_div.cpp",
+    "bytes": 26583,
+    "lines": 584,
+    "sha256": "799f9bf640cda0bc1cfd28a0ddd7056ed17317da2a8b870158b1875987bccd5e",
+    "entry_line": 150
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_kernel/complex_div.cpp",
+    "bytes": 319087,
+    "lines": 6052,
+    "sha256": "9dffeadec3b5965f023b4482fc6cb54b02750241a55ec81defd6340a7844e27a",
+    "entry_line": 5974
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_kernel/complex_div_tiling.h",
+    "bytes": 202,
+    "lines": 13,
+    "sha256": "86a72f766dc8b26770c7ce8c3e00aa7780925ca7283be3c303f27de0cadcd579"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 1,
+    "submission_id": "1816137",
+    "path": "extracted/ComplexDiv/rank1_submission_1816137/code/op_kernel/tiling_key_complex_div.h",
+    "bytes": 102,
+    "lines": 3,
+    "sha256": "61ee6dafd2f3249932354e018a74b1d86817a11f9e7b67a3bebc9eeb15a2d731"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_host/complex_div.cpp",
+    "bytes": 30778,
+    "lines": 641,
+    "sha256": "f0d74391802845836e2e9372180241e992952f57762a514b0ed5bac8d637f45b",
+    "entry_line": 55
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div.cpp",
+    "bytes": 6689,
+    "lines": 145,
+    "sha256": "1d2cdf6edce61dc5a7467ac9228463eb94532c4dce6901ff5c19cb6e0c2d2141",
+    "entry_line": 41
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_1d.h",
+    "bytes": 32270,
+    "lines": 666,
+    "sha256": "756e5c1b7c9febdb5823900aadfb76423449c017ac9e3316506bf98ac56cb1b8"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_col_outer.h",
+    "bytes": 119221,
+    "lines": 2318,
+    "sha256": "15b6fb1f7718f1f53b1b9ebc4838dda42324a0d10a46b790b9bdff894fca9383"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_common.h",
+    "bytes": 20090,
+    "lines": 479,
+    "sha256": "cce84534ba19c981936e10151f0094cded3198645efefefcb932fdaa71b327e3"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_row.h",
+    "bytes": 73500,
+    "lines": 1490,
+    "sha256": "2816f0b432eccea1952cd212385977bc01f015bd941ac7d0447ee2cd9342e5e1"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_static.h",
+    "bytes": 20205,
+    "lines": 396,
+    "sha256": "2e07cac82046f4e6d5bf7648cff6866d2b342b725d0f91608607989e77718bdf"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_static_hid.h",
+    "bytes": 42576,
+    "lines": 940,
+    "sha256": "d1f44e7c57a87d9e28076300f7f063e686d4794e6e6706109187194eca598f1b"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/complex_div_tiling.h",
+    "bytes": 1508,
+    "lines": 25,
+    "sha256": "20ca779de6f73767ebb45afd658655bc67c0e647041df5cd16860a4011b28097"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 2,
+    "submission_id": "1818919",
+    "path": "extracted/ComplexDiv/rank2_submission_1818919/code/op_kernel/tiling_key_complex_div.h",
+    "bytes": 4108,
+    "lines": 86,
+    "sha256": "ed121befc4fc0ed8ebfcab49869311b756b0be446420ea0161fa38d0fb8734c6"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_host/complex_div.cpp",
+    "bytes": 26714,
+    "lines": 565,
+    "sha256": "de96d26795835887ba22a80744578b448f0b7dc555f59d90f96a7928c93ee4b6",
+    "entry_line": 20
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_kernel/complex_div.cpp",
+    "bytes": 405549,
+    "lines": 7521,
+    "sha256": "22507a2d6f2d2a7037027435886d5f385884ddabaaf2fe71602be26a32fa7309",
+    "entry_line": 7425
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_kernel/complex_div_tiling.h",
+    "bytes": 1321,
+    "lines": 41,
+    "sha256": "7a53b46735220fbdc531f0cef1b94e932f7becd98b3f2a4a47c66eba4fa45780"
+  },
+  {
+    "operator": "ComplexDiv",
+    "rank": 3,
+    "submission_id": "1816062",
+    "path": "extracted/ComplexDiv/rank3_submission_1816062/code/op_kernel/tiling_key_complex_div.h",
+    "bytes": 2580,
+    "lines": 66,
+    "sha256": "898c6a0eab42964dde6e47f2db48335ed3216d4bd7abf0ef0c4f1a20eccf3e58"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_host/complex_exp.cpp",
+    "bytes": 12986,
+    "lines": 244,
+    "sha256": "c10d67ac4d138199e025f6b058b2911296a04869239bdf7a5dc6a33a083bc289",
+    "entry_line": 13
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_kernel/complex_exp.cpp",
+    "bytes": 126451,
+    "lines": 2560,
+    "sha256": "6e0e30818ff5ef06d38f67cb5990d76d916a37577786d51f7a0dd18878c2284a",
+    "entry_line": 2487
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_kernel/complex_exp_math.h",
+    "bytes": 3780,
+    "lines": 103,
+    "sha256": "6f4671fe545140cb97e883e9298cd0b9ad13e0517384cdeeac0754900507be3f"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_kernel/complex_exp_tiling.h",
+    "bytes": 2606,
+    "lines": 65,
+    "sha256": "48d144cdd847463a503626bb3bd6f6b20c46ae0c09496284b2c12489f61be17c"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 1,
+    "submission_id": "1817214",
+    "path": "extracted/ComplexExp/rank1_submission_1817214/code/op_kernel/tiling_key_complex_exp.h",
+    "bytes": 3292,
+    "lines": 27,
+    "sha256": "7bc8a46efd17ad703270f81c66ca9b9a30704ecd920ec2928ff061f8b232c872"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_host/complex_exp.cpp",
+    "bytes": 11526,
+    "lines": 298,
+    "sha256": "a2487e9dd2de481443e0cf943bebda323902a2f0c27ac7b49f3a61e4e69068ca",
+    "entry_line": 67
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_kernel/complex_exp.cpp",
+    "bytes": 109845,
+    "lines": 2354,
+    "sha256": "5e7023c7f604c1856db1a8a4d937535a0e9d6661109ef295268c32c94c6e1f76",
+    "entry_line": 2243
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_kernel/complex_exp_tiling.h",
+    "bytes": 4308,
+    "lines": 86,
+    "sha256": "5ae8fd236e924e36de38baf1d35a203b994800dfb240678bcfc01711c221d6e3"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 2,
+    "submission_id": "1817709",
+    "path": "extracted/ComplexExp/rank2_submission_1817709/code/op_kernel/tiling_key_complex_exp.h",
+    "bytes": 3792,
+    "lines": 83,
+    "sha256": "5f699103064332e0a6db211ebf3cbfe28dedd691fb3207a7581d53f08a4b4ac6"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_host/complex_exp.cpp",
+    "bytes": 10232,
+    "lines": 250,
+    "sha256": "c48630b058b55834c1980157d27e3c0526c321617cd2bbbc4fddaa66e5f48de9",
+    "entry_line": 38
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_kernel/complex_exp.cpp",
+    "bytes": 50587,
+    "lines": 903,
+    "sha256": "17fec69feddb0afb7bf7ba34353f01d33fc674bfcc3a0111ba2990521b8023c6",
+    "entry_line": 818
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_kernel/complex_exp_tiling.h",
+    "bytes": 224,
+    "lines": 10,
+    "sha256": "1da5c10169f2d5addc2dd3d1100c5edeb2c529340c03b716e2185256c9d08294"
+  },
+  {
+    "operator": "ComplexExp",
+    "rank": 3,
+    "submission_id": "1794590",
+    "path": "extracted/ComplexExp/rank3_submission_1794590/code/op_kernel/tiling_key_complex_exp.h",
+    "bytes": 883,
+    "lines": 24,
+    "sha256": "315b1b2281182b572ba0ebb48ab7cd984988b00c34b804f26af9af03b8efd77c"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_host/fourier_transform2_d.cpp",
+    "bytes": 5084,
+    "lines": 123,
+    "sha256": "e13af95b87b2e0f2e08894fb6532943f3181d84bbb84139fc5a69478fc46df7a",
+    "entry_line": 8
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_kernel/fourier_transform2_d.cpp",
+    "bytes": 375929,
+    "lines": 7070,
+    "sha256": "cc9432572b56225dbabbe3be8fa76f999dc9a81f661f0d4231765986aa1dd599",
+    "entry_line": 6918
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_kernel/fourier_transform2_d_tiling.h",
+    "bytes": 319,
+    "lines": 12,
+    "sha256": "b4f713caf8a522eec011044d501b4faa63af10a15c46860d1241d69776b045d6"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 1,
+    "submission_id": "1813812",
+    "path": "extracted/FourierTransform2D/rank1_submission_1813812/code/op_kernel/tiling_key_fourier_transform2_d.h",
+    "bytes": 13,
+    "lines": 1,
+    "sha256": "b3adf106d95b8934f690943f2921308b90be5b766c4c8ba250c792de56400201"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_host/fourier_transform2_d.cpp",
+    "bytes": 71696,
+    "lines": 1609,
+    "sha256": "c82cfb3922345da0d2ca5a8eb735da803c2f8841ff9d830ceb517c91e3cda6de",
+    "entry_line": 1355
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_kernel/fourier_transform2_d.cpp",
+    "bytes": 428328,
+    "lines": 6985,
+    "sha256": "138c8c4d57b3e0ec34071d627b18f0c4de849cc014e81807118d11c4f45c4a14",
+    "entry_line": 6920
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_kernel/fourier_transform2_d_tiling.h",
+    "bytes": 14494,
+    "lines": 248,
+    "sha256": "11906862c36e805c85a12abce3080abb041ce82d84e4657d9826088bdb978d6a"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 2,
+    "submission_id": "1805076",
+    "path": "extracted/FourierTransform2D/rank2_submission_1805076/code/op_kernel/tiling_key_fourier_transform2_d.h",
+    "bytes": 5090,
+    "lines": 123,
+    "sha256": "626c6c2b567676bdf13be675326ad3f7c96470497cdd772dbee4596b640de014"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_host/fourier_transform2_d.cpp",
+    "bytes": 14096,
+    "lines": 324,
+    "sha256": "58d4a76dc2e65e819617ab4ff8e7350cc8a5f2775bdfacc0a6bde79534a526cf",
+    "entry_line": 17
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/coexec_128_inv.h",
+    "bytes": 26354,
+    "lines": 422,
+    "sha256": "d3034a0af6be80a062850da85e3c36f223ee3b6d69031505611b18738072fb35"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/fourier_transform2_d.cpp",
+    "bytes": 297635,
+    "lines": 5575,
+    "sha256": "c8a264a5bbfb986a292a3a3056952ed3475cbeb2571825ccb366d8b43aaef0e4",
+    "entry_line": 5511
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/fourier_transform2_d_tiling.h",
+    "bytes": 381,
+    "lines": 18,
+    "sha256": "84dc5b8fed91f2adc9c45d31a396a8ae5fa8c910dc37808c677e6a05be9d99b6"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/large_band_fft.h",
+    "bytes": 94151,
+    "lines": 1838,
+    "sha256": "9a058b435b069132651dbcb41ca6d2b9a61d907c078e95a1b1943aee4003de6b"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/large_owner_fft.h",
+    "bytes": 74851,
+    "lines": 852,
+    "sha256": "fef8b8850191ca2c5cd8d67d305b0bf6f331207b9b6c91a54bfea45273d9be60"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/mix_groupf_fft.h",
+    "bytes": 86414,
+    "lines": 1732,
+    "sha256": "f7c34103e46c2eb382e7f53da330c081a1da2a5357b437145a6a4d5eb48128ef"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/narrow_fast_fft.h",
+    "bytes": 5103,
+    "lines": 108,
+    "sha256": "27ef70f9c3acc4b39f02051752cd044bb4e929e0839585da44de0c58ea613255"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/packed256_fft.h",
+    "bytes": 21187,
+    "lines": 447,
+    "sha256": "aaf26e5caa22905262db7fb01faf6c091fa439c1c629897644b90aa84f6bd8ab"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/packed512_fft.h",
+    "bytes": 50272,
+    "lines": 1019,
+    "sha256": "e35a686731a0c2db4a1d2cefbabf20e9dcb9afffdd79f0323d63d79de03450f7"
+  },
+  {
+    "operator": "FourierTransform2D",
+    "rank": 3,
+    "submission_id": "1818871",
+    "path": "extracted/FourierTransform2D/rank3_submission_1818871/code/op_kernel/tiling_key_fourier_transform2_d.h",
+    "bytes": 1072,
+    "lines": 30,
+    "sha256": "54984c4f9b7d415d7bc0cbf792004919d9d83219fe45973e6978e9c9b2297c96"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_host/fused_prop_step.cpp",
+    "bytes": 92981,
+    "lines": 2113,
+    "sha256": "ea8540a145a2d9f64d3daa21b0b473090364e562c5bdda97bac0c325cf7e750e",
+    "entry_line": 1766
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_c64_1024_f32.h",
+    "bytes": 93503,
+    "lines": 1960,
+    "sha256": "e780ffe5122a3f6c20e17616544dec3f17d636d61ccc65b3f571a5f2d8147967"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_c64_512_f16.h",
+    "bytes": 59470,
+    "lines": 1305,
+    "sha256": "766877fcb7527b5d8267294c0ed1217331f5a8d0dcff2e0518d9d4d46b287fb1"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_c64_512_f32.h",
+    "bytes": 58361,
+    "lines": 1315,
+    "sha256": "1748f0b8e357815812d41c23fad4ff452f007cf67273a821b9ce7f26a9b42abc"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_cube128.h",
+    "bytes": 61363,
+    "lines": 1494,
+    "sha256": "bbdf45c30ac85764b65723906c8e850edaf53a1a929ca21761bbcda63fa5c8fc"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_cube128_c64.h",
+    "bytes": 32660,
+    "lines": 623,
+    "sha256": "96cb146e6856534ebf6032ef7171d82ce6c4492f452dc9898b9993d0a647107c"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_cube128_f32.h",
+    "bytes": 22350,
+    "lines": 569,
+    "sha256": "9e635185c402a13a8d9cbe8268fb66326baafc11ce153941f2078ef4a001c0a3"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_cube_factored.h",
+    "bytes": 239474,
+    "lines": 5279,
+    "sha256": "b6e6319ae9001a4c85d0d2d0a3fe73b115bee29b2bcecc8c80544e685d4680df"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_cube_ozaki.h",
+    "bytes": 46411,
+    "lines": 664,
+    "sha256": "27d03be50e86ccc28af455c31e5f0a4557d26564b1a47bdf7fb5d3e6256aa72d"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_f32_1024.h",
+    "bytes": 104125,
+    "lines": 2052,
+    "sha256": "1c90aef9cc0b6a4cb050b5360fab22b7f9fbcb9c0fdb419068573e4ee4c4f93f"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_f32_512.h",
+    "bytes": 64242,
+    "lines": 1379,
+    "sha256": "3fc19a477517713c0fa00e3ddb2c90d290608ca2e7ab484a2bffb71b7d64759e"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_tiny.h",
+    "bytes": 38018,
+    "lines": 920,
+    "sha256": "95d196ce6dad106739d657c545422efcc895678eba214b52b479a95b145c3d30"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fps_tiny_c64.h",
+    "bytes": 26351,
+    "lines": 562,
+    "sha256": "719ae59afd23e70eb475e6f2cfa2d6d580044cbbb0ee0be5e9f75c22f2489934"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fused_prop_step.cpp",
+    "bytes": 97781,
+    "lines": 2424,
+    "sha256": "73c0215fa3878c1284ac9e88979ea911be7a4acab8edb28650ca01e133f16ed2",
+    "entry_line": 2261
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/fused_prop_step_tiling.h",
+    "bytes": 496,
+    "lines": 21,
+    "sha256": "d56a5cb605578606e6ebed55f96b1cc1635b02e80baebed6c318b6d41752b208"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 1,
+    "submission_id": "1816766",
+    "path": "extracted/FusedPropStep/rank1_submission_1816766/code/op_kernel/tiling_key_fused_prop_step.h",
+    "bytes": 5006,
+    "lines": 81,
+    "sha256": "0c06411cc51f612a1f0b9f7f5bac1db49d67e3ce144593a2ebb31b7c06ce2db6"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_host/fused_prop_step.cpp",
+    "bytes": 17667,
+    "lines": 14,
+    "sha256": "b0e38d52b46050299b1065a6a26cab819fb6c8bf64c553955e66843242682c12",
+    "entry_line": 7
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_kernel/fused_prop_step.cpp",
+    "bytes": 393915,
+    "lines": 700,
+    "sha256": "4f74e7807925a4e2a5647c498342212e0047245fca6f3207d2ff451e37e71576",
+    "entry_line": 588
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_kernel/fused_prop_step_tiling.h",
+    "bytes": 375864,
+    "lines": 519,
+    "sha256": "dd92e23147d938ea497137fc430e55fc021ede555317b59a70676f615487e8f1"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 2,
+    "submission_id": "1814241",
+    "path": "extracted/FusedPropStep/rank2_submission_1814241/code/op_kernel/tiling_key_fused_prop_step.h",
+    "bytes": 177368,
+    "lines": 225,
+    "sha256": "b913b2fa9b26b793d43418f06abbad5c56b762d40afc292e0fde410157743d1f"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_host/fused_prop_step.cpp",
+    "bytes": 52422,
+    "lines": 1065,
+    "sha256": "2e48b5f4aaa50f620435d4edca8be9a49402cb5ba5a9de7c6ab0494eec7f5bb7",
+    "entry_line": 117
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_kernel/fused_prop_step.cpp",
+    "bytes": 445833,
+    "lines": 3241,
+    "sha256": "4d6d33eed4599bdab29a5743f3f13e23c69b58b38d861c93fd550616bb01b93e",
+    "entry_line": 3241
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_kernel/fused_prop_step_tiling.h",
+    "bytes": 1049,
+    "lines": 27,
+    "sha256": "72225999cbc65a494e795269d80298a7589ba0d8c7820f64c8ff9c0a0a0bc00b"
+  },
+  {
+    "operator": "FusedPropStep",
+    "rank": 3,
+    "submission_id": "1817698",
+    "path": "extracted/FusedPropStep/rank3_submission_1817698/code/op_kernel/tiling_key_fused_prop_step.h",
+    "bytes": 3305,
+    "lines": 80,
+    "sha256": "5517657784fa3e0154e6a2e9b13121adfc62996988c14e8ff44823d534c4b52a"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_host/cylinder_query.cpp",
+    "bytes": 6003,
+    "lines": 140,
+    "sha256": "422539b31c68f2e4dcb4d1b6f184a713608782c631714c85ea0d6c1dce58c857",
+    "entry_line": 9
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_kernel/cylinder_query.cpp",
+    "bytes": 97429,
+    "lines": 2031,
+    "sha256": "acdb4befb2f066fdb93db3aee7c03655d175802cd956a242fcfdbd2c9a41ee1c",
+    "entry_line": 2004
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_kernel/cylinder_query_tiling.h",
+    "bytes": 1844,
+    "lines": 65,
+    "sha256": "e5a2c556b577cfe1b1149e555a472828323219c484042b5b146285dc608b9f1a"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 1,
+    "submission_id": "1818423",
+    "path": "extracted/CylinderQuery/rank1_submission_1818423/code/op_kernel/tiling_key_cylinder_query.h",
+    "bytes": 412,
+    "lines": 14,
+    "sha256": "26634658c1de455bbceaec95ee8cd14a9873a7e1d52a8eb4985d61d030d5f25c"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_host/cylinder_query.cpp",
+    "bytes": 49011,
+    "lines": 982,
+    "sha256": "8a1688809783c6ebff415815177710bc3c02099df6621ce95970a2ccba46395c",
+    "entry_line": 813
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/cq_const_leaves.h",
+    "bytes": 21613,
+    "lines": 410,
+    "sha256": "728a165a876a1e8b750d5d3ba6ed80e055b62443dff3d0fc21aa3be8fda3847f"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/cq_finals18_fast.h",
+    "bytes": 158296,
+    "lines": 3205,
+    "sha256": "a27fcbb960d3729c0e5161f72c0f3ada2320c0d1ba99e046b15f546bbdc9d608"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/cq_r20_100pt.h",
+    "bytes": 99087,
+    "lines": 1878,
+    "sha256": "5596955ad952ee42b4be8c52a3a9fbe0ba7c0cd26536bc572f0af0eed47168bd"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/cylinder_query.cpp",
+    "bytes": 354425,
+    "lines": 6824,
+    "sha256": "935b1ba184fcea8395fd6e08724bc9d2140e59f5358921f7af6a265549a4cddf",
+    "entry_line": 6476
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/cylinder_query_tiling.h",
+    "bytes": 2687,
+    "lines": 53,
+    "sha256": "f7696ce9afa6470e8fa207bb028b659e91f4c70b084042ebb9b86dbc23a61254"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 2,
+    "submission_id": "1803304",
+    "path": "extracted/CylinderQuery/rank2_submission_1803304/code/op_kernel/tiling_key_cylinder_query.h",
+    "bytes": 4678,
+    "lines": 112,
+    "sha256": "e0aeaa512e5354e05d1dbe54ec20698a772a75fdcb37175d483c1ab7a0ca2a11"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_host/cylinder_query.cpp",
+    "bytes": 8487,
+    "lines": 176,
+    "sha256": "1d0e63754c9f4b6f01fd3eae97329c10b4bb6c5649eccee9ce779591150a090f",
+    "entry_line": 8
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_kernel/cylinder_query.cpp",
+    "bytes": 154928,
+    "lines": 2717,
+    "sha256": "987bf1cc7de6c6ba5c42be66cf80465d0ede443286d1079c67eb68d2545c25ac",
+    "entry_line": 2683
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_kernel/cylinder_query_tiling.h",
+    "bytes": 318,
+    "lines": 18,
+    "sha256": "d3367f2295db480a8c4aa1b262eef535637740c0b1d7f0eb2af91878d73cc859"
+  },
+  {
+    "operator": "CylinderQuery",
+    "rank": 3,
+    "submission_id": "1796827",
+    "path": "extracted/CylinderQuery/rank3_submission_1796827/code/op_kernel/tiling_key_cylinder_query.h",
+    "bytes": 3098,
+    "lines": 34,
+    "sha256": "9566ce8f084b2fdc79ee3b28309b9b854a3d0bf6b8a068ccf5f5b7af8b4c9c3a"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_host/gather_coo.cpp",
+    "bytes": 44636,
+    "lines": 777,
+    "sha256": "56c5f0a4cdab0bca9d5d4b847da512bceaedd8a194fb64affa2850adc622f379",
+    "entry_line": 31
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/gather_coo.cpp",
+    "bytes": 205337,
+    "lines": 2975,
+    "sha256": "370bc41cc88baf7505e85d1188efc79d82869632d8ef4de447a25029854fa98f",
+    "entry_line": 2891
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/gather_coo_tiling.h",
+    "bytes": 785,
+    "lines": 20,
+    "sha256": "68b9bddad6264fe69a9f966a2e3ce3b7344e21851fa6e20e2bdd1a55f1486b80"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_large_stream_generic.h",
+    "bytes": 49877,
+    "lines": 882,
+    "sha256": "98e1f35a5dc25908a580fcb1b5b64e0781b1cff4d2b9107ce84d9efa34df056a"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_med128_v2.h",
+    "bytes": 16819,
+    "lines": 296,
+    "sha256": "38078e9791f4f3da62013ce3ba42ced0e167a367f2d85fa02757e0fc62f8498f"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_med128_v3.h",
+    "bytes": 24709,
+    "lines": 453,
+    "sha256": "105b639ab97bfb72ad3c86415e992a2b0118da42f4a11d1369edfdc701075bff"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_med128_v4.h",
+    "bytes": 24892,
+    "lines": 419,
+    "sha256": "c01d6362ea6ef7b1e1907937fff0a42905bcf859778fdba1d00bf656df44c286"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_med512_v2.h",
+    "bytes": 8758,
+    "lines": 177,
+    "sha256": "54d8364a7ff086849a292614ca5d36d4eef58b9c719c97a9b1722a657161c476"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_med_narrow_v2.h",
+    "bytes": 16624,
+    "lines": 280,
+    "sha256": "62e8c41778fe8cb5be2d24f87a5f230b61822622858d166eacefe05e4b6eb03f"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_narrow_sp_v2.h",
+    "bytes": 18331,
+    "lines": 335,
+    "sha256": "b2a95f204baa6f3b32eb89433ed4e5f09035f2786e208724b78a7556d068e93b"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_r1_r2_small_med.h",
+    "bytes": 15214,
+    "lines": 205,
+    "sha256": "fee25e97603b53b863b98f911f15b13df57fb69d955fec7bcff05dde18cc3199"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_r1_small_c07_c08.h",
+    "bytes": 6105,
+    "lines": 115,
+    "sha256": "42f4edc5dbb2ebd2dad29beb302ac13c6bb233f3cd2c58e8c4d8ed664875ea45"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_r4_wide_c06.h",
+    "bytes": 14362,
+    "lines": 254,
+    "sha256": "d3e4e86e743c14033150c2324a6ddef9566dab7373ddff6a9c817eab76c71581"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_small_all_v2.h",
+    "bytes": 5416,
+    "lines": 90,
+    "sha256": "b21de70d07dc8ba3b80744714255e5c522f7a570a3cf9f8771802e9467ec2457"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/regime_ub_narrow_med_l2.h",
+    "bytes": 54237,
+    "lines": 905,
+    "sha256": "cbb10ab09b650f23edffc78c07bd3f0670a8b72d21811776511092210f196dad"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 1,
+    "submission_id": "1812948",
+    "path": "extracted/GatherCoo/rank1_submission_1812948/code/op_kernel/tiling_key_gather_coo.h",
+    "bytes": 3298,
+    "lines": 46,
+    "sha256": "adb4acc0ea026045ff99d9e30714d39a463a231e95152a58194ac296449bf39d"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_host/gather_coo.cpp",
+    "bytes": 35910,
+    "lines": 547,
+    "sha256": "bf70e0c55f81f2e86d5aec24da5cd9502887af502997ea95c0964ca4864d9aae",
+    "entry_line": 9
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_kernel/gather_coo.cpp",
+    "bytes": 103535,
+    "lines": 1685,
+    "sha256": "8d5180054821ec9e0128834db0c73a71c93a41ec4d9e0ced9e3308252ba43e2a",
+    "entry_line": 1602
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_kernel/gather_coo_tiling.h",
+    "bytes": 219,
+    "lines": 12,
+    "sha256": "2410d1db64a8faddf35eadd6788e16721ade5ad07a5b0dd5e67a41228be02fde"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 2,
+    "submission_id": "1818395",
+    "path": "extracted/GatherCoo/rank2_submission_1818395/code/op_kernel/tiling_key_gather_coo.h",
+    "bytes": 6058,
+    "lines": 140,
+    "sha256": "ba441289d4b49dfc8dc25f4a6d386e19f5b71281bd4d9f49d09342b783a695d3"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_host/gather_coo.cpp",
+    "bytes": 13708,
+    "lines": 300,
+    "sha256": "b41710128b98bcb16e570d9af975738fc9bb8eb8a3736d92c949e6831ca5635b",
+    "entry_line": 20
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_kernel/gather_coo.cpp",
+    "bytes": 201953,
+    "lines": 3565,
+    "sha256": "c2cf8dfb72e7e72cf9fd61b30846d545c20adee4e4f95d432e8af0a89165351f",
+    "entry_line": 3511
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_kernel/gather_coo_tiling.h",
+    "bytes": 685,
+    "lines": 14,
+    "sha256": "0a26099973a327cf0f654427888a428aba6fbaa12c2b33cf32f9709c65fe9550"
+  },
+  {
+    "operator": "GatherCoo",
+    "rank": 3,
+    "submission_id": "1802603",
+    "path": "extracted/GatherCoo/rank3_submission_1802603/code/op_kernel/tiling_key_gather_coo.h",
+    "bytes": 1409,
+    "lines": 41,
+    "sha256": "805de956a94546c72ce5b4babe97b3df4d1f23dd4fad862eb26a72515f43f1f2"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_host/random_walk.cpp",
+    "bytes": 14212,
+    "lines": 335,
+    "sha256": "c8aa02c7e970ff92f56c5763e8bbb976660b3e6524ab04a2282ba7a7d6db2706",
+    "entry_line": 179
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_kernel/random_walk.cpp",
+    "bytes": 197665,
+    "lines": 4077,
+    "sha256": "f5f640348482b4ef2cc5a77d6f269c7b3aa3caca6b1d66690d7b7e4c63ab8194",
+    "entry_line": 4016
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_kernel/random_walk_tiling.h",
+    "bytes": 1870,
+    "lines": 54,
+    "sha256": "738cadeb613cccbfc4d74b7f24322d2eed586523816364dc3debbeac3c8f8e2f"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 1,
+    "submission_id": "1818789",
+    "path": "extracted/RandomWalk/rank1_submission_1818789/code/op_kernel/tiling_key_random_walk.h",
+    "bytes": 1391,
+    "lines": 31,
+    "sha256": "076669f55d1bf5fd3dc159f52dddcaaa99aaefd2676f88293603b6a86242ddd5"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_host/random_walk.cpp",
+    "bytes": 22832,
+    "lines": 466,
+    "sha256": "1e31227e4649ddcf226b6b720ee35a2dfc63dc0b3ee75660c144003c5e9c392a",
+    "entry_line": 157
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_kernel/random_walk.cpp",
+    "bytes": 184287,
+    "lines": 2992,
+    "sha256": "d2ea5d29ffbe44ca2b66099e36b762f99defc2b16ad49f4036f291a473b33b4f",
+    "entry_line": 2970
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_kernel/random_walk_tiling.h",
+    "bytes": 570,
+    "lines": 24,
+    "sha256": "90a1f3d9e9ed709714d4f65785f10e53b182399992aec491950b2f9c9989f617"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 2,
+    "submission_id": "1798331",
+    "path": "extracted/RandomWalk/rank2_submission_1798331/code/op_kernel/tiling_key_random_walk.h",
+    "bytes": 504,
+    "lines": 16,
+    "sha256": "040cb53e83eded63a959493c3c5beb7dd5d024fa55a87ae18f0705bcbb6013de"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_host/random_walk.cpp",
+    "bytes": 25185,
+    "lines": 547,
+    "sha256": "77cfc7246e1c736e2c75fc4840ab8a02995d01dc5512c736d9dc65822982cc36",
+    "entry_line": 49
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk.cpp",
+    "bytes": 117740,
+    "lines": 2510,
+    "sha256": "9c5a115b6307aa0f0bb7bb5987a3c74488ad3c0e153d2f3e6e0486f551f398c1",
+    "entry_line": 2463
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_fallback.h",
+    "bytes": 40220,
+    "lines": 872,
+    "sha256": "d2e7070d850bc9adf7837b956656cd48d2b09b51d256b65a97f2ae0b7b63bf44"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_large_biased.h",
+    "bytes": 95578,
+    "lines": 2066,
+    "sha256": "706b64acdcd8865e3a6e065056d14ce0cb3e8994ed596c6cd6ceb9ca72023581"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_med_zerows.h",
+    "bytes": 54476,
+    "lines": 1106,
+    "sha256": "338d0356ae792ec15fe2c776dc0ce5b2a3fc3cd8cb93d8ba5f84a41426afa5fc"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_sb_v66gen.h",
+    "bytes": 74655,
+    "lines": 1290,
+    "sha256": "26fc537c8ef06a8b71c44f0ad41321c01acc61dbc3ab79e7b7547a79ff10722d"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_small_med_biased.h",
+    "bytes": 34388,
+    "lines": 712,
+    "sha256": "1f5089eb07b67f5a9b860f5333ae81018d55baa2412f82d4e028a44a2dd84e3d"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_tc4_v66a.h",
+    "bytes": 63162,
+    "lines": 1087,
+    "sha256": "1f5e58429a31f1a427b5d0665437e2e797730dfff56e53fd6bba92175b59db2f"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_tc6_fastv28.h",
+    "bytes": 71559,
+    "lines": 1513,
+    "sha256": "b6ea8a837492238b7098e79cb45919bdf19fc36260d76cec31f735b6dc2027f8"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_tiling.h",
+    "bytes": 1371,
+    "lines": 22,
+    "sha256": "e8a36ae63333b936e6a27e6324e2b3c47399b4cfc7241cf4113b00899486ee30"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_tiny_group.h",
+    "bytes": 8530,
+    "lines": 145,
+    "sha256": "9f2b477bc7c0ce3213e9693ad491a0fd384def0a335a28949b93077f1868123d"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/random_walk_unif_v29.h",
+    "bytes": 23887,
+    "lines": 485,
+    "sha256": "bbc8c64864de8713ccb0cb10195eec1d0dd3e56f988b8db186324c7b77af69af"
+  },
+  {
+    "operator": "RandomWalk",
+    "rank": 3,
+    "submission_id": "1813632",
+    "path": "extracted/RandomWalk/rank3_submission_1813632/code/op_kernel/tiling_key_random_walk.h",
+    "bytes": 1866,
+    "lines": 41,
+    "sha256": "db7f682d038683c916d4c9f3b4c17c9ac2b672399e01869b07200d7600e31fae"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_host/segment_min_csr.cpp",
+    "bytes": 28243,
+    "lines": 504,
+    "sha256": "41eae0fdfa44862d5b64ecb55dfdb340fd0993db111273279619cde5bb41d012",
+    "entry_line": 338
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/segment_min_csr.cpp",
+    "bytes": 2878,
+    "lines": 74,
+    "sha256": "cde96cacf2ed0841817c1e22588516bb1ceec32b34b1e36afdac0900ba3bac11",
+    "entry_line": 14
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/segment_min_csr_tiling.h",
+    "bytes": 191,
+    "lines": 11,
+    "sha256": "f3ea238ff47c358b16bc07a4a6b6d841b5bcceab0e44dd833037e6224b70dc2a"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_common.h",
+    "bytes": 30930,
+    "lines": 616,
+    "sha256": "43fd85c8280c20f566a13f428f3048751ef265ec4a49248fdfa6106f4c319f1d"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_fallback.h",
+    "bytes": 17680,
+    "lines": 359,
+    "sha256": "9947521fe9fe5ac16c5e90e80638bfb242b1ce29ee02fa7bf8e0fa598d5137b9"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_fp16.h",
+    "bytes": 16384,
+    "lines": 274,
+    "sha256": "84f0afb64fe926734f483b031ad04eec0ea5165381b3a81527f63b3e068438f1"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_fp16_large.h",
+    "bytes": 214157,
+    "lines": 3964,
+    "sha256": "4d4c4c60d985714f2722ab6da60309863b458a578a705c22d88c698b91649432"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_mid16_32.h",
+    "bytes": 117866,
+    "lines": 2067,
+    "sha256": "88a5f5de9550ef1afb48c39c1d2f5c604cd25439cb569bbce9c71cc900fd6e3d"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_narrow8.h",
+    "bytes": 70041,
+    "lines": 1340,
+    "sha256": "d8040959639ae8c0eea0da07018a3fbb5597196a8986a1fe450bee0ad7dcb4ea"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_small.h",
+    "bytes": 8699,
+    "lines": 178,
+    "sha256": "b9ffc56134c4c9dbd79217d745877056574737bfa84fe34a1321757e73b78058"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_wide64.h",
+    "bytes": 72008,
+    "lines": 1363,
+    "sha256": "c75957b0815f436c5e99f78f46c51a3b07a5fe018daa76b70937ceae816f2405"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/smcsr_witness.h",
+    "bytes": 41249,
+    "lines": 820,
+    "sha256": "8ab68f396dfc20f31f81d8c3eb788a99db32f8a09db891fc7dbefec8d8ff76b0"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 1,
+    "submission_id": "1819137",
+    "path": "extracted/SegmentMinCsr/rank1_submission_1819137/code/op_kernel/tiling_key_segment_min_csr.h",
+    "bytes": 4487,
+    "lines": 36,
+    "sha256": "da756b0cd74b88f90deeb01cee61efefada5eca643ea87393e7a5fae7b7e30e0"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_host/segment_min_csr.cpp",
+    "bytes": 14911,
+    "lines": 269,
+    "sha256": "6a9fee5e015e15416399bf408d13daff5807933903353a5ac560e650146b98c9",
+    "entry_line": 16
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/segment_min_csr.cpp",
+    "bytes": 11653,
+    "lines": 225,
+    "sha256": "2a59ec052eecf1b1c5a7fcda29159987b7037f776bb55f35b4d28bbe855fe961",
+    "entry_line": 167
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/segment_min_csr_tiling.h",
+    "bytes": 586,
+    "lines": 21,
+    "sha256": "2b2ddccadba1fa0b524e55a5dd5cf68ba58f0cb0a5559b1cf5df29d1d0684a1d"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/segment_ranges.h",
+    "bytes": 52102,
+    "lines": 1082,
+    "sha256": "8dd206bb7147afce56efcdf03c587d791016e04db7b452550b5c80611625de7a"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/segment_top_block.h",
+    "bytes": 163671,
+    "lines": 3096,
+    "sha256": "6d454c8ea020eb8e3bf65e27024f3efe8b680f6451cdca9c571eae2d0b383956"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 2,
+    "submission_id": "1819085",
+    "path": "extracted/SegmentMinCsr/rank2_submission_1819085/code/op_kernel/tiling_key_segment_min_csr.h",
+    "bytes": 592,
+    "lines": 19,
+    "sha256": "3abc911b1be46c34292a0c137f0463808731f102a04c4a50f79eeabbc43c4068"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_host/segment_min_csr.cpp",
+    "bytes": 12035,
+    "lines": 14,
+    "sha256": "3c352d9b193b6bbd109388f8067c7f2a374056e41c5965d113bede8ccfe73623",
+    "entry_line": 11
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/b21_fp16_small.h",
+    "bytes": 28064,
+    "lines": 22,
+    "sha256": "f4c88141ef2c3afbcb3c4ef98f4c3fc55e9ed4f4f5e4ff6fee604e0051214094"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/b25_fp16_small_ub.h",
+    "bytes": 13897,
+    "lines": 11,
+    "sha256": "79cc06e2dbbc45b001739a14f8b59f0cf635acf08e5a50eb7178ce7f3d0eba07"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/b25_fp16_ub_st.h",
+    "bytes": 49662,
+    "lines": 89,
+    "sha256": "8c14e1d3b32b843946c5736a52c46fda242038219260132b7834cf3511e0a237"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/b28_fp16_zero_ws.h",
+    "bytes": 91271,
+    "lines": 97,
+    "sha256": "828f0df115c23c103b36f058e528b0aa42c596666261f00a09aa5d94a85f40b9"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/fallback_buckets.h",
+    "bytes": 66134,
+    "lines": 23,
+    "sha256": "a7f70da6b4d95373daa5a3baa04fe40a08a4f6d2deb75daad63e971a5dc7b2ff"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/fp16_k1_zero_ws.h",
+    "bytes": 47214,
+    "lines": 36,
+    "sha256": "b363a76eb8e35683422e8ea1e8bf3d4d5a4042e7a1d714824031c2e972facef3"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p1_a0008.h",
+    "bytes": 3995,
+    "lines": 13,
+    "sha256": "993bff0e1e7d04b0ef5cae8fd4334ae884b98cd8787df30faaaee67fb47ce907"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p2_a0014.h",
+    "bytes": 2836,
+    "lines": 13,
+    "sha256": "8cdbc7bb7277802639dcc2561137fe047f0a9657f5d9253f21ab47447bdc6661"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p3_ub_st.h",
+    "bytes": 18396,
+    "lines": 33,
+    "sha256": "efda64e33e2f8862a76bef5a7bc332f296f1ed715f51d861a6106810c3b08430"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p6_wide64.h",
+    "bytes": 19673,
+    "lines": 25,
+    "sha256": "bcf1322b1911f6125a22bdafd441bd4a84fd4bbb512812b454f71d3e74bb57d1"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p7_a0025.h",
+    "bytes": 8702,
+    "lines": 6,
+    "sha256": "7b24c9c38c560e06e115e14687c013d37308a1b8495d78019e06bd6e5b49cf8d"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/p8_a0033.h",
+    "bytes": 8888,
+    "lines": 11,
+    "sha256": "24d406b63012593003961f30ba160ec4b3d7a705b1b0e11ad6e90c810ad0d476"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/segment_min_csr.cpp",
+    "bytes": 4774,
+    "lines": 35,
+    "sha256": "0627ea3910494f82aa8eccac6ea3be145b77f75e6472906ac1acc9a15dc9ddde",
+    "entry_line": 26
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/segment_min_csr_tiling.h",
+    "bytes": 1193,
+    "lines": 38,
+    "sha256": "0ba13d780ebc4d6131e41d048ccf9e8daf8d776d0c62966c48b928c5c3d5d0f8"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/sm_common.h",
+    "bytes": 5926,
+    "lines": 211,
+    "sha256": "193d218c8480778a2b769d1ec1ac7c146d1249d6203cf70704d8861104069bc3"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/sm_mono_fp16.h",
+    "bytes": 13037,
+    "lines": 24,
+    "sha256": "95381c8b92d8e9efeaaaaaeb25aec9552c7e86403e09f4d29f229f3e2f54add0"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/tiling_key_segment_min_csr.h",
+    "bytes": 3322,
+    "lines": 81,
+    "sha256": "e62101dbaecdc18a57ecbe98320afb4867c2c59da619ba92857ba8615ab3aee1"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/ub_rmq_32.h",
+    "bytes": 17146,
+    "lines": 28,
+    "sha256": "10b6bff4efcf6fc9d3010bb20a439e713ad6192cf85a3202baf0e5cedae3c9b5"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/ub_rmq_8.h",
+    "bytes": 32081,
+    "lines": 39,
+    "sha256": "e21e773ebed2281a959b34103381871a96927febf38a5f7b916b81da7f0fb602"
+  },
+  {
+    "operator": "SegmentMinCsr",
+    "rank": 3,
+    "submission_id": "1818015",
+    "path": "extracted/SegmentMinCsr/rank3_submission_1818015/code/op_kernel/ub_rmq_8_fp16.h",
+    "bytes": 60862,
+    "lines": 41,
+    "sha256": "05f0db823b6520e19079653f5dd1bfdcd8846fe7f775772e8e12353fb73d42f9"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_host/spmm_sum.cpp",
+    "bytes": 18813,
+    "lines": 357,
+    "sha256": "32203aa55e89f6b092f671fe26c1f8bbe637c0290140f694c0863099f2eb76b1",
+    "entry_line": 9
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_c3u1.h",
+    "bytes": 59744,
+    "lines": 1212,
+    "sha256": "bfbd9eceaefb0007ab1c6685fb4f8af7472e1c09cc0a7bf3686a75c23ffe3477"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_c5_refine.h",
+    "bytes": 87003,
+    "lines": 1574,
+    "sha256": "e41458569c114ee31bff1ec0adde22e438a4c52b12bb853efdaceb6ce1a79480"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_mid_prefix.h",
+    "bytes": 109883,
+    "lines": 2074,
+    "sha256": "096060ba52e22716559e07b166c7dca89f81cb0d5617679f94b10fefe2c7ca44"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_small_fast.h",
+    "bytes": 30594,
+    "lines": 498,
+    "sha256": "b223f551a7de3404ba65105de0a52071fdf162dd0806c5638140bd1eb1faa64d"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_sum.cpp",
+    "bytes": 6305,
+    "lines": 140,
+    "sha256": "c224ab1ed85366533a048ec6735520942be3f771bfe1d6fde4c573c32eb0266f",
+    "entry_line": 87
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_sum_tiling.h",
+    "bytes": 445,
+    "lines": 20,
+    "sha256": "b6b39f2023f2d07fc7ea673e2d1e661fcca9752e901fc984c1f3a36f831a6d5b"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/spmm_wide_prefix.h",
+    "bytes": 332181,
+    "lines": 6379,
+    "sha256": "b4ba45c48be931d2321b3f374881d6ddc185c1e763868afca10eb76bf0ab2ec6"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 1,
+    "submission_id": "1815121",
+    "path": "extracted/SpmmSum/rank1_submission_1815121/code/op_kernel/tiling_key_spmm_sum.h",
+    "bytes": 3709,
+    "lines": 92,
+    "sha256": "3e588f8d23a49fe34c316bf38bfea15a6dc7929891d5ea1f796a883e7b8172c8"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_host/spmm_sum.cpp",
+    "bytes": 16206,
+    "lines": 325,
+    "sha256": "e7cea2c7a233a83c065b85bd681a36d498c131e8de7b8aa98c762d3ca3f91b41",
+    "entry_line": 13
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_kernel/spmm_sum.cpp",
+    "bytes": 445512,
+    "lines": 9518,
+    "sha256": "7c514708c72187a3bef58bfc6ef1f0cecd0b1f8b00dd04a8c8105f76d3971e30",
+    "entry_line": 9460
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_kernel/spmm_sum_tiling.h",
+    "bytes": 163080,
+    "lines": 3640,
+    "sha256": "7dddfab4532b47d2497729e8c7bd6d66d254be1fdd338f356c23f7b8ab5061b0"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 2,
+    "submission_id": "1816580",
+    "path": "extracted/SpmmSum/rank2_submission_1816580/code/op_kernel/tiling_key_spmm_sum.h",
+    "bytes": 3526,
+    "lines": 78,
+    "sha256": "3ee2cee59dc873b105d4420dccf9115ceebbc3fb79b5d1e3cce84db0c2848f90"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_host/spmm_sum.cpp",
+    "bytes": 27415,
+    "lines": 456,
+    "sha256": "d501b53d388779b7f3e6f7a7dfc0f7eb52f4b2de0a8f583c2edcc83ee69932f7",
+    "entry_line": 9
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/half_public_four.h",
+    "bytes": 13972,
+    "lines": 247,
+    "sha256": "2bd7664de4b7a802df273d6391fa5d1224b7cb60095cda83fb96a3c00f19130a"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/native_simd_calendar.h",
+    "bytes": 27540,
+    "lines": 480,
+    "sha256": "1531e2c454fa47344d9cc21c41fd1433548fb3a4066be437dbe540e8ad5cd91c"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/packed_native_rows.h",
+    "bytes": 61720,
+    "lines": 1137,
+    "sha256": "f8b7e81b761687773c8928fbc9175375b5b4a61e48b874471eab3778f9b79b96"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/row_line_dot.h",
+    "bytes": 3473,
+    "lines": 74,
+    "sha256": "2d2e68ee118410941dac8a947d826cfdd35efd7d5f65cd129d32830e3b461d25"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/scalar_output_pages.h",
+    "bytes": 7598,
+    "lines": 154,
+    "sha256": "3523bae2fb7add11bbe09e1bcb81e67c7da8a54a2764a01a884bb8a3efbb1143"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/short_native_blocks.h",
+    "bytes": 6173,
+    "lines": 114,
+    "sha256": "1d8be2f7f69231097aa81314fc54f10b169f88da68f525b4e13546c07133b76d"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/single_row_dot.h",
+    "bytes": 3212,
+    "lines": 70,
+    "sha256": "8b7ecf2025de781f734217817a09271529648ddf4827af22a30024900c6bdc9a"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/spmm_sum.cpp",
+    "bytes": 503964,
+    "lines": 8547,
+    "sha256": "e80325833b007b094e7432d19871d592153e748ca791fe18149adfc9387a7706",
+    "entry_line": 8325
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/spmm_sum_tiling.h",
+    "bytes": 327,
+    "lines": 12,
+    "sha256": "5f50733bbf23efb7627950739a4a423aee4cffbc6221e8737a18e73a640691b9"
+  },
+  {
+    "operator": "SpmmSum",
+    "rank": 3,
+    "submission_id": "1816157",
+    "path": "extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/tiling_key_spmm_sum.h",
+    "bytes": 1898,
+    "lines": 43,
+    "sha256": "46e03c39a09c5d5955ba6ad4b00a1d70ee5995b205fad8644e43fe9e8dda40b7"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_host/spspmm.cpp",
+    "bytes": 8905,
+    "lines": 152,
+    "sha256": "174af6c03d9b696913512fc8894d6fa252f4be3c32a02f70ee43cc471d53301c",
+    "entry_line": 37
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_kernel/spspmm.cpp",
+    "bytes": 425487,
+    "lines": 7562,
+    "sha256": "7f7a8689ba54a99224e3020e725f30d98650990e7f3ad6a39cbe849b973283fd",
+    "entry_line": 6964
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_kernel/spspmm_tiling.h",
+    "bytes": 457576,
+    "lines": 6113,
+    "sha256": "34a594f8515ed6acb5934ec15ce2e32c2992f208db8f16efc9101c1ec26df419"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 1,
+    "submission_id": "1819180",
+    "path": "extracted/Spspmm/rank1_submission_1819180/code/op_kernel/tiling_key_spspmm.h",
+    "bytes": 5060,
+    "lines": 113,
+    "sha256": "2e93f508d6738b1a4f37ff15bf2d27d035eb02530f844eeb2f8aaa4b4e12e9a7"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_host/spspmm.cpp",
+    "bytes": 12747,
+    "lines": 246,
+    "sha256": "b763826bcbe70887bc453631e3df84dd8d572447c27f8df64ead33a9f0411933",
+    "entry_line": 7
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_kernel/spspmm.cpp",
+    "bytes": 494864,
+    "lines": 10296,
+    "sha256": "355fcc334936bb9a9b4becb0c74480901aad80ee85277134d015d5488ab3495b",
+    "entry_line": 10215
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_kernel/spspmm_tiling.h",
+    "bytes": 98,
+    "lines": 3,
+    "sha256": "bf8dad967750814b2251b7b74da029ce59059c53b1f4b6bf91e918d47e344f10"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 2,
+    "submission_id": "1818496",
+    "path": "extracted/Spspmm/rank2_submission_1818496/code/op_kernel/tiling_key_spspmm.h",
+    "bytes": 1226,
+    "lines": 28,
+    "sha256": "f2882e8fab522b8488a8139a9060dda21fecd6822c829d3a42d1d591a559f99b"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/CMakeLists.txt",
+    "bytes": 390,
+    "lines": 21,
+    "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/README.md",
+    "bytes": 391,
+    "lines": 12,
+    "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_host/CMakeLists.txt",
+    "bytes": 599,
+    "lines": 25,
+    "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_host/spspmm.cpp",
+    "bytes": 34796,
+    "lines": 648,
+    "sha256": "a4bb15dac206e1ded96b3495599698be770bac2df2cf1f574aa6d41017ee4370",
+    "entry_line": 22
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/CMakeLists.txt",
+    "bytes": 293,
+    "lines": 15,
+    "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm.cpp",
+    "bytes": 241341,
+    "lines": 4722,
+    "sha256": "43c7e09b1ed337b06da50f236b37ac186806dedf0fb3635f85a1601ba8ec840a",
+    "entry_line": 4706
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_c3_u1.h",
+    "bytes": 57788,
+    "lines": 1189,
+    "sha256": "98bd9ef9e84c6358bf3fca9f80da1695f5ec688e8b4b00bc2315fc3a94d911f6"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_cube_v2.h",
+    "bytes": 114014,
+    "lines": 1971,
+    "sha256": "487ddedfb73dd9d566bbd44d2aa23f32680f52f589c514133f78cdf8897305f3"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_small_empty.h",
+    "bytes": 218921,
+    "lines": 4198,
+    "sha256": "18af72df5d95ded37f47d49229a603aa5069947847e59ea6cf9de592ead7c86b"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_sparse_aiv.h",
+    "bytes": 109407,
+    "lines": 2151,
+    "sha256": "fd2cd6ae17a83038d8b1ebfb81c3cdba257d472ed037c7dfab6dc2cd8aa98d77"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_tiling.h",
+    "bytes": 514,
+    "lines": 25,
+    "sha256": "e4a8d7d136c1ca2c092b3592ab91490f961374774e63e7785ce97d65bcce62c5"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/spspmm_tiny_ultra.h",
+    "bytes": 89345,
+    "lines": 1815,
+    "sha256": "d64225aa306a302c4fce50fe71603dc0199a4540a30fd63bdc785619d15f7cfb"
+  },
+  {
+    "operator": "Spspmm",
+    "rank": 3,
+    "submission_id": "1819072",
+    "path": "extracted/Spspmm/rank3_submission_1819072/code/op_kernel/tiling_key_spspmm.h",
+    "bytes": 7083,
+    "lines": 169,
+    "sha256": "2d1585bf2f7ea1a3a1d8774d202e20544ab6d60e18f151d69e19d1a94f2c9c3c"
+  }
+]

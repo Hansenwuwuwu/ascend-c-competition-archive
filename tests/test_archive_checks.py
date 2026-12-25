@@ -61,6 +61,24 @@ class PublicArchiveChecksTests(unittest.TestCase):
         self.require_checker()
         self.assertEqual(archive_checks.secret_kinds('{"token":"publicAttachmentIdentifier","document_token":"publicDocumentId"}'), [])
 
+    def test_manufacturing_archive_matches_announcement_and_zip_members(self):
+        base = Path(__file__).resolve().parents[1] / 'archives/2026-manufacturing'
+        self.assertEqual(archive_checks.check_manufacturing(base), [])
+
+    def test_manufacturing_entry_links_point_to_functions(self):
+        base = Path(__file__).resolve().parents[1] / 'archives/2026-manufacturing'
+        doc = (base / 'README.md').read_text(encoding='utf-8')
+        index = json.loads((base / 'source_index.json').read_text(encoding='utf-8'))
+        entries = [row for row in index if 'entry_line' in row]
+        self.assertEqual(len(entries), 90)
+        for row in entries:
+            path, line = row['path'], row['entry_line']
+            self.assertIn(f'({path}#L{line})', doc)
+            code = (base / path).read_text(encoding='utf-8-sig').splitlines()
+            marker = 'TilingFunc(' if '/op_host/' in path else '__global__'
+            self.assertIn(marker, code[line - 1])
+            self.assertFalse(code[line - 1].lstrip().startswith('//'))
+
     def test_frozen_snapshot_summary_records_completed_source_review(self):
         summary_path = Path(__file__).resolve().parents[1] / 'archives/2026-electric-power/deep_audit/COVERAGE_SUMMARY.json'
         summary = json.loads(summary_path.read_text(encoding='utf-8'))

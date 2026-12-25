@@ -1,0 +1,41 @@
+#pragma once
+
+#include "ascendc/host_api/tiling/template_argument.h"
+
+#define GC_PATH_C1_FP32_128X8    0
+#define GC_PATH_C2_FP32_64X64    1
+#define GC_PATH_C3_FP32_K128     2
+#define GC_PATH_C4_FP32_8192X32  3
+#define GC_PATH_C5_FP32_K32      4
+#define GC_PATH_C6_FP32_K256     5
+#define GC_PATH_C7_FP16_128X8    6
+#define GC_PATH_C8_FP16_64X64    7
+#define GC_PATH_GEN_AIC128       8
+#define GC_PATH_GEN_MIX_B4       9
+#define GC_PATH_GEN_MIX_B2       10
+#define GC_PATH_GEN_MIX_B1       11
+#define GC_PATH_GEN_AIV_B4       12
+#define GC_PATH_GEN_AIV_B2       13
+#define GC_PATH_GEN_AIV_B1       14
+#define GC_PATH_GEN_AIV_BYPASS   15
+#define GC_PATH_GEN_SRC_TILED    16
+
+ASCENDC_TPL_ARGS_DECL(GatherCoo,
+    ASCENDC_TPL_UINT_DECL(GC_PATH, ASCENDC_TPL_8_BW, ASCENDC_TPL_UI_LIST,
+                          0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16),
+);
+
+ASCENDC_TPL_SEL(
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_UINT_SEL(GC_PATH, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 6, 7, 9, 10, 11),
+        ASCENDC_TPL_KERNEL_TYPE_SEL(ASCENDC_TPL_MIX_AIV_1_0),
+    ),
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_UINT_SEL(GC_PATH, ASCENDC_TPL_UI_LIST, 4, 8),
+        ASCENDC_TPL_KERNEL_TYPE_SEL(ASCENDC_TPL_MIX_AIC_1_2),
+    ),
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_UINT_SEL(GC_PATH, ASCENDC_TPL_UI_LIST, 5, 12, 13, 14, 15, 16),
+        ASCENDC_TPL_KERNEL_TYPE_SEL(ASCENDC_TPL_AIV_ONLY),
+    ),
+);

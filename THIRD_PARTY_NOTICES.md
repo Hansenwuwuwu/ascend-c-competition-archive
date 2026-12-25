@@ -1,6 +1,12 @@
 # 第三方来源与权利边界
 
-## 第三方公示源码与ZIP
+## 2026 制造行业算子专场
+
+2026-12-25 从[组委会公示](https://globalcomputing.feishu.cn/wiki/S8rgwAFRZixsgvkNrXUctG8HnGg)采集 45 份预赛提交。队伍、名次、提交 ID、原包和源码见[制造专场目录](archives/2026-manufacturing/README.md)。[15 道题面](archives/2026-manufacturing/problems/README.md)取自 CANNJudge 公开预赛题目，PDF 为本仓库根据原文排印的阅读版。
+
+原包和题面权利归相应作者或权利人。BallQuery 提交 1788131 的 [Host](archives/2026-manufacturing/extracted/BallQuery/rank1_submission_1788131/code/op_host/ball_query.cpp#L1) 和 [Kernel](archives/2026-manufacturing/extracted/BallQuery/rank1_submission_1788131/code/op_kernel/ball_query.cpp#L1) 源文件带有 Apache-2.0 标识，随附[许可文本](archives/2026-manufacturing/source/Apache-2.0.txt)。该标识的范围不扩展至其他文件或提交。本仓库保留原始声明，未对全套公示材料另行授权。
+
+## 2026 电力行业算子专场公示源码与 ZIP
 
 来源：[2026电力行业算子专场公示页面](https://globalcomputing.feishu.cn/wiki/OpFlwqe4Ji7jLvkRWRDcIrXRn3b)，2026-11-08采集快照。队伍、提交ID、页面“决策顺序”、ZIP及源码目录见[归档清单](archives/2026-electric-power/README.md)；更完整的公开附件元数据见[manifest](archives/2026-electric-power/manifest.json)。页面附件token是公开文件的资源标识，不是账号登录凭证。
 
@@ -10,7 +16,7 @@
 
 本仓库不对第三方代码或PDF整体授予MIT、Apache或其他统一许可证。后续若取得明确授权，逐提交记录其适用范围，不覆盖其他作者的内容。
 
-## 原始题目PDF
+## 电力专场原始题目 PDF
 
 [10份题目](archives/2026-electric-power/problems/README.md)由维护者从本地题目材料提供，未修改PDF字节。题目文本、图示、商标等仍归相应权利人；出处/来源核对与授权状态不能由PDF哈希相同代替。
 

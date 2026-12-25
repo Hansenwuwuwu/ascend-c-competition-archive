@@ -2,9 +2,33 @@
 
 这里保存公开的昇腾算子竞赛材料，以及围绕这些材料完成的源码审读和方法整理。目标是让以后遇到相近题目时，能从题目契约出发找到可参考的实现，而不是只留下一个代码压缩包或一串技巧名称。
 
-仓库分三层：原始材料用于追溯来源；逐文件审读账本记录代码实际写了什么；设计复盘与方法索引归纳实现思路及其迁移条件。获奖提交的官方 Judge 结果是本届正确性与性能表现的依据；逐行审读则帮助读者理解代码并找到可借鉴之处，不要求为原提交另做本地复测。
+制造专场可按题号对照原题和三份公示工程。电力专场还提供逐文件审读记录、设计复盘与跨题方法索引。
 
-## 从哪里开始
+## 2026 制造行业算子专场
+
+[15 题与 45 份提交](archives/2026-manufacturing/README.md) · [CANNJudge 题面](archives/2026-manufacturing/problems/README.md) · [逐文件目录](archives/2026-manufacturing/SOURCE_CATALOG.md)
+
+下表按预赛复核后的拟晋级名单排列。点击题名查看题面，点击提交 ID 进入代码工程。名次仅指[公示](https://globalcomputing.feishu.cn/wiki/S8rgwAFRZixsgvkNrXUctG8HnGg)中的顺序。
+
+| 题号 | 方向 | 题面 | 打印版 | 第 1 名 | 第 2 名 | 第 3 名 |
+|---|---|---|---|---|---|---|
+| 01 | 点云计算 | [BallQuery](archives/2026-manufacturing/problems/01_BallQuery.md) | [PDF](archives/2026-manufacturing/problems/01_BallQuery.pdf) | [1788131](archives/2026-manufacturing/extracted/BallQuery/rank1_submission_1788131/code/) | [1809062](archives/2026-manufacturing/extracted/BallQuery/rank2_submission_1809062/code/) | [1814911](archives/2026-manufacturing/extracted/BallQuery/rank3_submission_1814911/code/) |
+| 02 | 点云计算 | [FurthestPointSample](archives/2026-manufacturing/problems/02_FurthestPointSample.md) | [PDF](archives/2026-manufacturing/problems/02_FurthestPointSample.pdf) | [1816271](archives/2026-manufacturing/extracted/FurthestPointSample/rank1_submission_1816271/code/) | [1816459](archives/2026-manufacturing/extracted/FurthestPointSample/rank2_submission_1816459/code/) | [1817642](archives/2026-manufacturing/extracted/FurthestPointSample/rank3_submission_1817642/code/) |
+| 03 | 点云计算 | [GridCluster](archives/2026-manufacturing/problems/03_GridCluster.md) | [PDF](archives/2026-manufacturing/problems/03_GridCluster.pdf) | [1817360](archives/2026-manufacturing/extracted/GridCluster/rank1_submission_1817360/code/) | [1810223](archives/2026-manufacturing/extracted/GridCluster/rank2_submission_1810223/code/) | [1813992](archives/2026-manufacturing/extracted/GridCluster/rank3_submission_1813992/code/) |
+| 04 | 点云计算 | [Radius](archives/2026-manufacturing/problems/04_Radius.md) | [PDF](archives/2026-manufacturing/problems/04_Radius.pdf) | [1816765](archives/2026-manufacturing/extracted/Radius/rank1_submission_1816765/code/) | [1811106](archives/2026-manufacturing/extracted/Radius/rank2_submission_1811106/code/) | [1817896](archives/2026-manufacturing/extracted/Radius/rank3_submission_1817896/code/) |
+| 05 | 仿真计算 | [ComplexAbs](archives/2026-manufacturing/problems/05_ComplexAbs.md) | [PDF](archives/2026-manufacturing/problems/05_ComplexAbs.pdf) | [1793979](archives/2026-manufacturing/extracted/ComplexAbs/rank1_submission_1793979/code/) | [1783913](archives/2026-manufacturing/extracted/ComplexAbs/rank2_submission_1783913/code/) | [1757502](archives/2026-manufacturing/extracted/ComplexAbs/rank3_submission_1757502/code/) |
+| 06 | 仿真计算 | [ComplexDiv](archives/2026-manufacturing/problems/06_ComplexDiv.md) | [PDF](archives/2026-manufacturing/problems/06_ComplexDiv.pdf) | [1816137](archives/2026-manufacturing/extracted/ComplexDiv/rank1_submission_1816137/code/) | [1818919](archives/2026-manufacturing/extracted/ComplexDiv/rank2_submission_1818919/code/) | [1816062](archives/2026-manufacturing/extracted/ComplexDiv/rank3_submission_1816062/code/) |
+| 07 | 仿真计算 | [ComplexExp](archives/2026-manufacturing/problems/07_ComplexExp.md) | [PDF](archives/2026-manufacturing/problems/07_ComplexExp.pdf) | [1817214](archives/2026-manufacturing/extracted/ComplexExp/rank1_submission_1817214/code/) | [1817709](archives/2026-manufacturing/extracted/ComplexExp/rank2_submission_1817709/code/) | [1794590](archives/2026-manufacturing/extracted/ComplexExp/rank3_submission_1794590/code/) |
+| 08 | 仿真计算 | [FourierTransform2D](archives/2026-manufacturing/problems/08_FourierTransform2D.md) | [PDF](archives/2026-manufacturing/problems/08_FourierTransform2D.pdf) | [1813812](archives/2026-manufacturing/extracted/FourierTransform2D/rank1_submission_1813812/code/) | [1805076](archives/2026-manufacturing/extracted/FourierTransform2D/rank2_submission_1805076/code/) | [1818871](archives/2026-manufacturing/extracted/FourierTransform2D/rank3_submission_1818871/code/) |
+| 09 | 仿真计算 | [FusedPropStep](archives/2026-manufacturing/problems/09_FusedPropStep.md) | [PDF](archives/2026-manufacturing/problems/09_FusedPropStep.pdf) | [1816766](archives/2026-manufacturing/extracted/FusedPropStep/rank1_submission_1816766/code/) | [1814241](archives/2026-manufacturing/extracted/FusedPropStep/rank2_submission_1814241/code/) | [1817698](archives/2026-manufacturing/extracted/FusedPropStep/rank3_submission_1817698/code/) |
+| 10 | 机器人抓取 | [CylinderQuery](archives/2026-manufacturing/problems/10_CylinderQuery.md) | [PDF](archives/2026-manufacturing/problems/10_CylinderQuery.pdf) | [1818423](archives/2026-manufacturing/extracted/CylinderQuery/rank1_submission_1818423/code/) | [1803304](archives/2026-manufacturing/extracted/CylinderQuery/rank2_submission_1803304/code/) | [1796827](archives/2026-manufacturing/extracted/CylinderQuery/rank3_submission_1796827/code/) |
+| 11 | 图计算 | [GatherCoo](archives/2026-manufacturing/problems/11_GatherCoo.md) | [PDF](archives/2026-manufacturing/problems/11_GatherCoo.pdf) | [1812948](archives/2026-manufacturing/extracted/GatherCoo/rank1_submission_1812948/code/) | [1818395](archives/2026-manufacturing/extracted/GatherCoo/rank2_submission_1818395/code/) | [1802603](archives/2026-manufacturing/extracted/GatherCoo/rank3_submission_1802603/code/) |
+| 12 | 图计算 | [RandomWalk](archives/2026-manufacturing/problems/12_RandomWalk.md) | [PDF](archives/2026-manufacturing/problems/12_RandomWalk.pdf) | [1818789](archives/2026-manufacturing/extracted/RandomWalk/rank1_submission_1818789/code/) | [1798331](archives/2026-manufacturing/extracted/RandomWalk/rank2_submission_1798331/code/) | [1813632](archives/2026-manufacturing/extracted/RandomWalk/rank3_submission_1813632/code/) |
+| 13 | 图计算 | [SegmentMinCsr](archives/2026-manufacturing/problems/13_SegmentMinCsr.md) | [PDF](archives/2026-manufacturing/problems/13_SegmentMinCsr.pdf) | [1819137](archives/2026-manufacturing/extracted/SegmentMinCsr/rank1_submission_1819137/code/) | [1819085](archives/2026-manufacturing/extracted/SegmentMinCsr/rank2_submission_1819085/code/) | [1818015](archives/2026-manufacturing/extracted/SegmentMinCsr/rank3_submission_1818015/code/) |
+| 14 | 图计算 | [SpmmSum](archives/2026-manufacturing/problems/14_SpmmSum.md) | [PDF](archives/2026-manufacturing/problems/14_SpmmSum.pdf) | [1815121](archives/2026-manufacturing/extracted/SpmmSum/rank1_submission_1815121/code/) | [1816580](archives/2026-manufacturing/extracted/SpmmSum/rank2_submission_1816580/code/) | [1816157](archives/2026-manufacturing/extracted/SpmmSum/rank3_submission_1816157/code/) |
+| 15 | 图计算 | [Spspmm](archives/2026-manufacturing/problems/15_Spspmm.md) | [PDF](archives/2026-manufacturing/problems/15_Spspmm.pdf) | [1819180](archives/2026-manufacturing/extracted/Spspmm/rank1_submission_1819180/code/) | [1818496](archives/2026-manufacturing/extracted/Spspmm/rank2_submission_1818496/code/) | [1819072](archives/2026-manufacturing/extracted/Spspmm/rank3_submission_1819072/code/) |
+
+## 电力专场阅读指南
 
 如果只想快速了解某个题，按这个顺序阅读：
 
@@ -42,7 +66,7 @@
 
 原始PDF由仓库维护者提供；题面PDF的SHA-256与审计时使用的材料一致。题目正式名称为“电力巡检算子 SwiGLU”。2026-11-08 公示快照没有该题获奖源码；之后用户提供的前三名 ZIP 已作为独立的本地补充材料归档，来源、名次映射和权利边界见[赛事归档说明](archives/2026-electric-power/README.md)。
 
-## 审计做到了什么
+## 电力专场审计范围
 
 九道有公开提交的题目共27份提交、271个源码文件、139,460行源码，完成了首轮连续源码审读。每题的逐文件范围和哈希记录在 `archives/2026-electric-power/deep_audit/coverage/`；全局统计见[覆盖清单](archives/2026-electric-power/deep_audit/COVERAGE_SUMMARY.json)。重复的相同源码按哈希核对后复用审读记录，不重复计作新的算法实现。
 
@@ -60,6 +84,7 @@
 
 ## 仓库怎么维护
 
+- `archives/2026-manufacturing/` 保存 15 道预赛题的 Markdown 原文、排印 PDF、45 个公示 ZIP 和解压工程。该专场已完成材料校验与入口索引，未做逐行审计。
 - `archives/2026-electric-power/raw/` 保存收到的原始压缩包；`extracted/` 保存解压源码；`problems/` 保存题面PDF。审计和本地实验不应改写这些原始材料。
 - `deep_audit/` 保存题面契约、设计复盘、逐行审读账本和覆盖记录。新增审计结论应能回到具体源码文件/行段，并注明证据级别。
 - `methods/` 汇总跨题可迁移的方法。进入方法索引不代表适用于所有题；每条方法都应保留必要前提和失效边界。

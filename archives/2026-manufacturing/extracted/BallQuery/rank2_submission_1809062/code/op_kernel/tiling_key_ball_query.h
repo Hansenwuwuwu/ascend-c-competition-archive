@@ -1,0 +1,14 @@
+#pragma once
+#include "ascendc/host_api/tiling/template_argument.h"
+
+ASCENDC_TPL_ARGS_DECL(BallQuery,
+    ASCENDC_TPL_DATATYPE_DECL(DT_XYZ, C_DT_FLOAT, C_DT_FLOAT16),
+    ASCENDC_TPL_UINT_DECL(PathId, 5, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15),
+);
+ASCENDC_TPL_SEL(
+    ASCENDC_TPL_ARGS_SEL(
+        ASCENDC_TPL_DATATYPE_SEL(DT_XYZ, C_DT_FLOAT, C_DT_FLOAT16),
+        ASCENDC_TPL_UINT_SEL(PathId, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15),
+        ASCENDC_TPL_KERNEL_TYPE_SEL(ASCENDC_TPL_MIX_AIV_1_0),
+    ),
+);
