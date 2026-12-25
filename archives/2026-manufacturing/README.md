@@ -4,7 +4,9 @@
 
 **15 道题，45 份提交，480 个解压文件。** 组委会于 12 月 10 日公布预赛复核后的拟晋级名单，公示截至 12 月 14 日 17:00（北京时间）。下列名次按原文记录，不代表线下决赛成绩或奖金分配。
 
-点击提交 ID 打开完整工程，Host 和 Kernel 列直接定位分块函数与设备端入口。每题的短说明归纳题面中的计算规则和阅读重点。原始 ZIP 已比对附件大小、校验 CRC，解压文件与包内数据逐字节核对。本次未逐行审计算法、编译工程或在 NPU 上复测。
+点击提交 ID 打开完整工程，Host 和 Kernel 列直接定位分块函数与设备端入口。每题的短说明归纳题面中的计算规则和阅读重点。原始 ZIP 已比对附件大小、校验 CRC，解压文件与包内数据逐字节核对。逐行静态检查覆盖全部文件，语义复核聚焦每份提交的关键路径。未编译或在 NPU 上复测。
+
+[15 题设计对照](deep_audit/README.md) · [复用方法](deep_audit/DESIGN_CLASSIFICATION.md) · [规则与算例](deep_audit/SPEC_CONTRACTS.md)
 
 | 方向 | 题目 |
 |---|---|
@@ -19,6 +21,8 @@
 
 ## 01 BallQuery
 
+[三份优化思路](deep_audit/problems/01_BallQuery_REVIEW.md) · [源码证据与行段表](deep_audit/problems/01_BallQuery.md)
+
 [点云计算 · 原题](problems/01_BallQuery.md) · [打印版](problems/01_BallQuery.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/ballquery)
 
 按输入索引取前 K 个球内点，严格小于半径。缺位补首个命中索引，无命中填 0。
@@ -30,6 +34,8 @@
 | 3 | 太乙玄御 | [1814911](extracted/BallQuery/rank3_submission_1814911/code/) | [L13](extracted/BallQuery/rank3_submission_1814911/code/op_host/ball_query.cpp#L13) | [L4710](extracted/BallQuery/rank3_submission_1814911/code/op_kernel/ball_query.cpp#L4710) | [ZIP](raw/BallQuery/rank3_submission_1814911.zip) |
 
 ## 02 FurthestPointSample
+
+[三份优化思路](deep_audit/problems/02_FurthestPointSample_REVIEW.md) · [源码证据与行段表](deep_audit/problems/02_FurthestPointSample.md)
 
 [点云计算 · 原题](problems/02_FurthestPointSample.md) · [打印版](problems/02_FurthestPointSample.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/furthestpointsample)
 
@@ -43,6 +49,8 @@
 
 ## 03 GridCluster
 
+[三份优化思路](deep_audit/problems/03_GridCluster_REVIEW.md) · [源码证据与行段表](deep_audit/problems/03_GridCluster.md)
+
 [点云计算 · 原题](problems/03_GridCluster.md) · [打印版](problems/03_GridCluster.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/gridcluster)
 
 坐标除以网格宽度后向零截断。线性编号从第 0 维开始累积步长。
@@ -54,6 +62,8 @@
 | 3 | dududu121 的队伍 | [1813992](extracted/GridCluster/rank3_submission_1813992/code/) | [L114](extracted/GridCluster/rank3_submission_1813992/code/op_host/grid_cluster.cpp#L114) | [L2659](extracted/GridCluster/rank3_submission_1813992/code/op_kernel/grid_cluster.cpp#L2659) | [ZIP](raw/GridCluster/rank3_submission_1813992.zip) |
 
 ## 04 Radius
+
+[三份优化思路](deep_audit/problems/04_Radius_REVIEW.md) · [源码证据与行段表](deep_audit/problems/04_Radius.md)
 
 [点云计算 · 原题](problems/04_Radius.md) · [打印版](problems/04_Radius.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/radius)
 
@@ -67,6 +77,8 @@
 
 ## 05 ComplexAbs
 
+[三份优化思路](deep_audit/problems/05_ComplexAbs_REVIEW.md) · [源码证据与行段表](deep_audit/problems/05_ComplexAbs.md)
+
 [仿真计算 · 原题](problems/05_ComplexAbs.md) · [打印版](problems/05_ComplexAbs.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/complexabs)
 
 复数输入逐元素求模，输出 float32。用单位圆和零输入对照实部、虚部的读取。
@@ -78,6 +90,8 @@
 | 3 | GavinNull 的队伍 | [1757502](extracted/ComplexAbs/rank3_submission_1757502/code/) | [L9](extracted/ComplexAbs/rank3_submission_1757502/code/op_host/complex_abs.cpp#L9) | [L281](extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/complex_abs.cpp#L281) | [ZIP](raw/ComplexAbs/rank3_submission_1757502.zip) |
 
 ## 06 ComplexDiv
+
+[三份优化思路](deep_audit/problems/06_ComplexDiv_REVIEW.md) · [源码证据与行段表](deep_audit/problems/06_ComplexDiv.md)
 
 [仿真计算 · 原题](problems/06_ComplexDiv.md) · [打印版](problems/06_ComplexDiv.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/complexdiv)
 
@@ -91,6 +105,8 @@
 
 ## 07 ComplexExp
 
+[三份优化思路](deep_audit/problems/07_ComplexExp_REVIEW.md) · [源码证据与行段表](deep_audit/problems/07_ComplexExp.md)
+
 [仿真计算 · 原题](problems/07_ComplexExp.md) · [打印版](problems/07_ComplexExp.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/complexexp)
 
 实数输入求指数。复数输入以实部决定模长，以虚部计算正弦和余弦。
@@ -102,6 +118,8 @@
 | 3 | 锄大地之圆头耗子再出征 | [1794590](extracted/ComplexExp/rank3_submission_1794590/code/) | [L38](extracted/ComplexExp/rank3_submission_1794590/code/op_host/complex_exp.cpp#L38) | [L818](extracted/ComplexExp/rank3_submission_1794590/code/op_kernel/complex_exp.cpp#L818) | [ZIP](raw/ComplexExp/rank3_submission_1794590.zip) |
 
 ## 08 FourierTransform2D
+
+[三份优化思路](deep_audit/problems/08_FourierTransform2D_REVIEW.md) · [源码证据与行段表](deep_audit/problems/08_FourierTransform2D.md)
 
 [仿真计算 · 原题](problems/08_FourierTransform2D.md) · [打印版](problems/08_FourierTransform2D.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/fouriertransform2d)
 
@@ -115,6 +133,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 
 ## 09 FusedPropStep
 
+[三份优化思路](deep_audit/problems/09_FusedPropStep_REVIEW.md) · [源码证据与行段表](deep_audit/problems/09_FusedPropStep.md)
+
 [仿真计算 · 原题](problems/09_FusedPropStep.md) · [打印版](problems/09_FusedPropStep.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/fusedpropstep)
 
 频域乘子 h 沿批次广播。核对 norm 开关，避免重复或遗漏逆变换的缩放。
@@ -126,6 +146,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 | 3 | 瘫坐眩晕看椅子爆炸 | [1817698](extracted/FusedPropStep/rank3_submission_1817698/code/) | [L117](extracted/FusedPropStep/rank3_submission_1817698/code/op_host/fused_prop_step.cpp#L117) | [L3241](extracted/FusedPropStep/rank3_submission_1817698/code/op_kernel/fused_prop_step.cpp#L3241) | [ZIP](raw/FusedPropStep/rank3_submission_1817698.zip) |
 
 ## 10 CylinderQuery
+
+[三份优化思路](deep_audit/problems/10_CylinderQuery_REVIEW.md) · [源码证据与行段表](deep_audit/problems/10_CylinderQuery.md)
 
 [机器人抓取 · 原题](problems/10_CylinderQuery.md) · [打印版](problems/10_CylinderQuery.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/cylinderquery)
 
@@ -139,6 +161,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 
 ## 11 GatherCoo
 
+[三份优化思路](deep_audit/problems/11_GatherCoo_REVIEW.md) · [源码证据与行段表](deep_audit/problems/11_GatherCoo.md)
+
 [图计算 · 原题](problems/11_GatherCoo.md) · [打印版](problems/11_GatherCoo.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/gathercoo)
 
 按 index 逐行读取特征，重复索引仍要在各自位置输出。比较不同特征宽度的搬运方式。
@@ -150,6 +174,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 | 3 | dududu121 的队伍 | [1802603](extracted/GatherCoo/rank3_submission_1802603/code/) | [L20](extracted/GatherCoo/rank3_submission_1802603/code/op_host/gather_coo.cpp#L20) | [L3511](extracted/GatherCoo/rank3_submission_1802603/code/op_kernel/gather_coo.cpp#L3511) | [ZIP](raw/GatherCoo/rank3_submission_1802603.zip) |
 
 ## 12 RandomWalk
+
+[三份优化思路](deep_audit/problems/12_RandomWalk_REVIEW.md) · [源码证据与行段表](deep_audit/problems/12_RandomWalk.md)
 
 [图计算 · 原题](problems/12_RandomWalk.md) · [打印版](problems/12_RandomWalk.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/randomwalk)
 
@@ -163,6 +189,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 
 ## 13 SegmentMinCsr
 
+[三份优化思路](deep_audit/problems/13_SegmentMinCsr_REVIEW.md) · [源码证据与行段表](deep_audit/problems/13_SegmentMinCsr.md)
+
 [图计算 · 原题](problems/13_SegmentMinCsr.md) · [打印版](problems/13_SegmentMinCsr.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/segmentmincsr)
 
 最小值并列保留首次出现的全局行号。空段输出 0，索引填 E。
@@ -175,6 +203,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 
 ## 14 SpmmSum
 
+[三份优化思路](deep_audit/problems/14_SpmmSum_REVIEW.md) · [源码证据与行段表](deep_audit/problems/14_SpmmSum.md)
+
 [图计算 · 原题](problems/14_SpmmSum.md) · [打印版](problems/14_SpmmSum.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/spmmsum)
 
 按列升序做加权累加，空行写零。比较长行与短行的工作划分。
@@ -186,6 +216,8 @@ N、M 均为 2 的幂。正逆变换的指数符号相反，逆变换还需除�
 | 3 | Polaris | [1816157](extracted/SpmmSum/rank3_submission_1816157/code/) | [L9](extracted/SpmmSum/rank3_submission_1816157/code/op_host/spmm_sum.cpp#L9) | [L8325](extracted/SpmmSum/rank3_submission_1816157/code/op_kernel/spmm_sum.cpp#L8325) | [ZIP](raw/SpmmSum/rank3_submission_1816157.zip) |
 
 ## 15 Spspmm
+
+[三份优化思路](deep_audit/problems/15_Spspmm_REVIEW.md) · [源码证据与行段表](deep_audit/problems/15_Spspmm.md)
 
 [图计算 · 原题](problems/15_Spspmm.md) · [打印版](problems/15_Spspmm.pdf) · [CANNJudge](https://cannjudge.cn/public/gcc_2026_mfg/spspmm)
 

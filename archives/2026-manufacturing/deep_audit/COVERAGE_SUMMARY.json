@@ -1,0 +1,98 @@
+{
+ "kind": "line_static_pass",
+ "operators": [
+  {
+   "operator": "BallQuery",
+   "files": 24,
+   "lines": 11288,
+   "spans": 370
+  },
+  {
+   "operator": "FurthestPointSample",
+   "files": 25,
+   "lines": 23606,
+   "spans": 853
+  },
+  {
+   "operator": "GridCluster",
+   "files": 24,
+   "lines": 9035,
+   "spans": 277
+  },
+  {
+   "operator": "Radius",
+   "files": 48,
+   "lines": 45151,
+   "spans": 1104
+  },
+  {
+   "operator": "ComplexAbs",
+   "files": 24,
+   "lines": 1936,
+   "spans": 117
+  },
+  {
+   "operator": "ComplexDiv",
+   "files": 30,
+   "lines": 22250,
+   "spans": 618
+  },
+  {
+   "operator": "ComplexExp",
+   "files": 25,
+   "lines": 7226,
+   "spans": 343
+  },
+  {
+   "operator": "FourierTransform2D",
+   "files": 31,
+   "lines": 28755,
+   "spans": 939
+  },
+  {
+   "operator": "FusedPropStep",
+   "files": 36,
+   "lines": 28851,
+   "spans": 1128
+  },
+  {
+   "operator": "CylinderQuery",
+   "files": 27,
+   "lines": 18878,
+   "spans": 516
+  },
+  {
+   "operator": "GatherCoo",
+   "files": 36,
+   "lines": 14752,
+   "spans": 419
+  },
+  {
+   "operator": "RandomWalk",
+   "files": 33,
+   "lines": 20610,
+   "spans": 788
+  },
+  {
+   "operator": "SegmentMinCsr",
+   "files": 52,
+   "lines": 17427,
+   "spans": 559
+  },
+  {
+   "operator": "SpmmSum",
+   "files": 36,
+   "lines": 37460,
+   "spans": 916
+  },
+  {
+   "operator": "Spspmm",
+   "files": 29,
+   "lines": 41620,
+   "spans": 1015
+  }
+ ],
+ "files": 480,
+ "lines": 328845,
+ "spans": 9962
+}

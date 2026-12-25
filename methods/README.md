@@ -1,5 +1,18 @@
 # 可复用方法检索
 
+## 2026 制造行业算子专场
+
+[十类跨题方法与 45 份实现索引](../archives/2026-manufacturing/deep_audit/DESIGN_CLASSIFICATION.md) · [题目对应的算例](../archives/2026-manufacturing/deep_audit/SPEC_CONTRACTS.md)
+
+| 优化目标 | 推荐对照 | 需要保留的条件 |
+|---|---|---|
+| 少算不可能命中的点 | [BallQuery](../archives/2026-manufacturing/deep_audit/problems/01_BallQuery_REVIEW.md) 与 [CylinderQuery](../archives/2026-manufacturing/deep_audit/problems/10_CylinderQuery_REVIEW.md) | 判空必须为充分条件，未通过要有完整搜索 |
+| 尽早复用 UB | [ComplexAbs](../archives/2026-manufacturing/deep_audit/problems/05_ComplexAbs_REVIEW.md) 与 [FourierTransform2D](../archives/2026-manufacturing/deep_audit/problems/08_FourierTransform2D_REVIEW.md) | 分开跟踪输入最后一次读和输出搬运结束 |
+| 选择合适的区间摘要 | [SegmentMinCsr](../archives/2026-manufacturing/deep_audit/problems/13_SegmentMinCsr_REVIEW.md) 与 [SpmmSum](../archives/2026-manufacturing/deep_audit/problems/14_SpmmSum_REVIEW.md) | 带首索引的最小值允许重叠，求和前缀差另需控制舍入 |
+| 降低图数据的重复访存 | [GatherCoo](../archives/2026-manufacturing/deep_audit/problems/11_GatherCoo_REVIEW.md) 与 [RandomWalk](../archives/2026-manufacturing/deep_audit/problems/12_RandomWalk_REVIEW.md) | 重排行号保留输出位置，邻接缓存校验标签和有效区间 |
+
+## 2026 电力行业算子专场
+
 完整的逐题条件与限制见[P/F/G分类总报告](../archives/2026-electric-power/deep_audit/DESIGN_CLASSIFICATION.md)。本页是检索入口，不是已实测提速的模板库。
 
 |先遇到什么问题|优先阅读的机制与来源|迁移前必须确认|

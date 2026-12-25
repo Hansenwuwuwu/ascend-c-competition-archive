@@ -1,0 +1,820 @@
+{
+ "operator": "ComplexAbs",
+ "submissions": [
+  {
+   "submission": "1793979",
+   "rank": 1,
+   "files": [
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/CMakeLists.txt",
+     "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96",
+     "lines": 21,
+     "roles": {
+      "构建": 15,
+      "空行": 6
+     },
+     "spans": [
+      [
+       1,
+       21
+      ]
+     ],
+     "trace_hash": "116ae5e23301e97aebd87f338ade3923e296f1721957c07a5fbd5a939403d0b1"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/README.md",
+     "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b",
+     "lines": 12,
+     "roles": {
+      "文档": 9,
+      "空行": 3
+     },
+     "spans": [
+      [
+       1,
+       12
+      ]
+     ],
+     "trace_hash": "5dee3910037aaa11c3b441ef30e3a9f6cbb58286a51d37f24b70d466bb4f97f4"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_host/CMakeLists.txt",
+     "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885",
+     "lines": 25,
+     "roles": {
+      "构建": 18,
+      "空行": 4,
+      "注释": 3
+     },
+     "spans": [
+      [
+       1,
+       25
+      ]
+     ],
+     "trace_hash": "f6c0bc8ffb1666ad0df6355f942ff62fa32a716488e90f0541548b00b05eb11c"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_host/complex_abs.cpp",
+     "sha256": "44b641c6a310d0f27ef8f99b496b3c12c63d194bce253727d7adc101b2eed365",
+     "lines": 147,
+     "roles": {
+      "预处理": 5,
+      "空行": 16,
+      "声明或表达式": 61,
+      "结构": 18,
+      "操作": 47
+     },
+     "spans": [
+      [
+       1,
+       19
+      ],
+      [
+       20,
+       122
+      ],
+      [
+       123,
+       138
+      ],
+      [
+       139,
+       144
+      ],
+      [
+       145,
+       147
+      ]
+     ],
+     "trace_hash": "d90e14894ec0f26e885a3cd18d58fac0e5e4f2e85952df976a33d48c90686975"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/CMakeLists.txt",
+     "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c",
+     "lines": 15,
+     "roles": {
+      "注释": 3,
+      "构建": 10,
+      "空行": 2
+     },
+     "spans": [
+      [
+       1,
+       15
+      ]
+     ],
+     "trace_hash": "6b6760a08a262cec63a6ea89a07691ae769e7e88d2b44742f178a218f0712888"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/complex_abs.cpp",
+     "sha256": "7f1a9d2869e9b15b14436f62611e37e214feb38d070cc966bca3398f468a7caf",
+     "lines": 364,
+     "roles": {
+      "预处理": 41,
+      "空行": 37,
+      "声明或表达式": 115,
+      "操作": 137,
+      "结构": 31,
+      "注释": 3
+     },
+     "spans": [
+      [
+       1,
+       14
+      ],
+      [
+       15,
+       21
+      ],
+      [
+       22,
+       22
+      ],
+      [
+       23,
+       33
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       35,
+       47
+      ],
+      [
+       48,
+       48
+      ],
+      [
+       49,
+       55
+      ],
+      [
+       56,
+       57
+      ],
+      [
+       58,
+       67
+      ],
+      [
+       68,
+       68
+      ],
+      [
+       69,
+       78
+      ],
+      [
+       79,
+       80
+      ],
+      [
+       81,
+       85
+      ],
+      [
+       86,
+       87
+      ],
+      [
+       88,
+       92
+      ],
+      [
+       93,
+       93
+      ],
+      [
+       94,
+       99
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       101,
+       106
+      ],
+      [
+       107,
+       107
+      ],
+      [
+       108,
+       113
+      ],
+      [
+       114,
+       120
+      ],
+      [
+       121,
+       137
+      ],
+      [
+       138,
+       139
+      ],
+      [
+       140,
+       179
+      ],
+      [
+       180,
+       187
+      ],
+      [
+       188,
+       193
+      ],
+      [
+       194,
+       205
+      ],
+      [
+       206,
+       228
+      ],
+      [
+       229,
+       229
+      ],
+      [
+       230,
+       329
+      ],
+      [
+       330,
+       333
+      ],
+      [
+       334,
+       334
+      ],
+      [
+       335,
+       352
+      ],
+      [
+       353,
+       364
+      ]
+     ],
+     "trace_hash": "e7459426556b6d121ad7669149a7e17be877d8da977878a60a567bd84154dd36"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/complex_abs_tiling.h",
+     "sha256": "10df4e087b82acf9ca78be133841b86ec1b421512d2259342d9553979d574f0d",
+     "lines": 8,
+     "roles": {
+      "预处理": 4,
+      "空行": 1,
+      "声明或表达式": 2,
+      "结构": 1
+     },
+     "spans": [
+      [
+       1,
+       8
+      ]
+     ],
+     "trace_hash": "a9236bd853b9445efff98c2bf69aeef4aaaef9fe20c170b1df7519859aca2a52"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank1_submission_1793979/code/op_kernel/tiling_key_complex_abs.h",
+     "sha256": "5563625e9cbe0384058400525c3420c78ccf1c6f155ddb2d665e10d160c1faeb",
+     "lines": 8,
+     "roles": {
+      "预处理": 2,
+      "空行": 1,
+      "声明或表达式": 4,
+      "结构": 1
+     },
+     "spans": [
+      [
+       1,
+       8
+      ]
+     ],
+     "trace_hash": "40a9ba3c81bed86d330968289adb7e916ce4734259c8e4f6d3dadcb6ca4c3047"
+    }
+   ]
+  },
+  {
+   "submission": "1783913",
+   "rank": 2,
+   "files": [
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/CMakeLists.txt",
+     "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96",
+     "lines": 21,
+     "roles": {
+      "构建": 15,
+      "空行": 6
+     },
+     "spans": [
+      [
+       1,
+       21
+      ]
+     ],
+     "trace_hash": "116ae5e23301e97aebd87f338ade3923e296f1721957c07a5fbd5a939403d0b1"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/README.md",
+     "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b",
+     "lines": 12,
+     "roles": {
+      "文档": 9,
+      "空行": 3
+     },
+     "spans": [
+      [
+       1,
+       12
+      ]
+     ],
+     "trace_hash": "5dee3910037aaa11c3b441ef30e3a9f6cbb58286a51d37f24b70d466bb4f97f4"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_host/CMakeLists.txt",
+     "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885",
+     "lines": 25,
+     "roles": {
+      "构建": 18,
+      "空行": 4,
+      "注释": 3
+     },
+     "spans": [
+      [
+       1,
+       25
+      ]
+     ],
+     "trace_hash": "f6c0bc8ffb1666ad0df6355f942ff62fa32a716488e90f0541548b00b05eb11c"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_host/complex_abs.cpp",
+     "sha256": "43877f399e36ebc2d96b034daea9dd4df981d1ca925858a9dcb6c031a6b31b2f",
+     "lines": 150,
+     "roles": {
+      "预处理": 6,
+      "空行": 17,
+      "声明或表达式": 35,
+      "操作": 68,
+      "结构": 23,
+      "注释": 1
+     },
+     "spans": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       39
+      ],
+      [
+       40,
+       40
+      ],
+      [
+       41,
+       113
+      ],
+      [
+       114,
+       117
+      ],
+      [
+       118,
+       126
+      ],
+      [
+       127,
+       135
+      ],
+      [
+       136,
+       147
+      ],
+      [
+       148,
+       150
+      ]
+     ],
+     "trace_hash": "f09bed1e643334da804872000a71cd8d6c64be0d140fb8a70ca71200bf172bf5"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/CMakeLists.txt",
+     "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c",
+     "lines": 15,
+     "roles": {
+      "注释": 3,
+      "构建": 10,
+      "空行": 2
+     },
+     "spans": [
+      [
+       1,
+       15
+      ]
+     ],
+     "trace_hash": "6b6760a08a262cec63a6ea89a07691ae769e7e88d2b44742f178a218f0712888"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/complex_abs.cpp",
+     "sha256": "f8a206a4f120e807244179ba553cca86f2abbaec924519cfbb055d203df26e38",
+     "lines": 550,
+     "roles": {
+      "预处理": 5,
+      "空行": 52,
+      "声明或表达式": 189,
+      "操作": 263,
+      "结构": 32,
+      "注释": 9
+     },
+     "spans": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       17
+      ],
+      [
+       18,
+       18
+      ],
+      [
+       19,
+       38
+      ],
+      [
+       39,
+       39
+      ],
+      [
+       40,
+       59
+      ],
+      [
+       60,
+       60
+      ],
+      [
+       61,
+       79
+      ],
+      [
+       80,
+       80
+      ],
+      [
+       81,
+       104
+      ],
+      [
+       105,
+       105
+      ],
+      [
+       106,
+       140
+      ],
+      [
+       141,
+       142
+      ],
+      [
+       143,
+       221
+      ],
+      [
+       222,
+       223
+      ],
+      [
+       224,
+       281
+      ],
+      [
+       282,
+       282
+      ],
+      [
+       283,
+       294
+      ],
+      [
+       295,
+       295
+      ],
+      [
+       296,
+       308
+      ],
+      [
+       309,
+       309
+      ],
+      [
+       310,
+       429
+      ],
+      [
+       430,
+       525
+      ],
+      [
+       526,
+       526
+      ],
+      [
+       527,
+       550
+      ]
+     ],
+     "trace_hash": "dd5377cde023bbfbd73d6283de83c3056c2447aeb5ddc8021e6dbb2ddd447646"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/complex_abs_tiling.h",
+     "sha256": "825cf0da6f0ef3ef708d3aa6d2e93467fbee26b8b938ee780452a7ceafe42cd8",
+     "lines": 20,
+     "roles": {
+      "预处理": 2,
+      "空行": 4,
+      "声明或表达式": 13,
+      "结构": 1
+     },
+     "spans": [
+      [
+       1,
+       20
+      ]
+     ],
+     "trace_hash": "ecd616a776e6c8b857240cd4e3f6f7a4edeaefaf18d89c0f38450591ac96f59f"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank2_submission_1783913/code/op_kernel/tiling_key_complex_abs.h",
+     "sha256": "cdc2fcf6cb4e04866f151cb54f5da27c7bb048ba1ca4adab20f35d10d159e349",
+     "lines": 14,
+     "roles": {
+      "预处理": 2,
+      "空行": 3,
+      "操作": 6,
+      "结构": 3
+     },
+     "spans": [
+      [
+       1,
+       14
+      ]
+     ],
+     "trace_hash": "a8e7f08ab0eadc8ff577199bd3fe52f3cd3fbe1e27b566e32712760af1db467b"
+    }
+   ]
+  },
+  {
+   "submission": "1757502",
+   "rank": 3,
+   "files": [
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/CMakeLists.txt",
+     "sha256": "4d80dfa56e57233720d4ad85e61e7219845153b586f04a9691372bd11f221b96",
+     "lines": 21,
+     "roles": {
+      "构建": 15,
+      "空行": 6
+     },
+     "spans": [
+      [
+       1,
+       21
+      ]
+     ],
+     "trace_hash": "116ae5e23301e97aebd87f338ade3923e296f1721957c07a5fbd5a939403d0b1"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/README.md",
+     "sha256": "578d4892898556bb70488c563435fa8a8b8a0e20b052da7af330232553acec5b",
+     "lines": 12,
+     "roles": {
+      "文档": 9,
+      "空行": 3
+     },
+     "spans": [
+      [
+       1,
+       12
+      ]
+     ],
+     "trace_hash": "5dee3910037aaa11c3b441ef30e3a9f6cbb58286a51d37f24b70d466bb4f97f4"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_host/CMakeLists.txt",
+     "sha256": "819ea7ece6e174adb09d90a86287a955ed2284ff81a087132b2584edc25d1885",
+     "lines": 25,
+     "roles": {
+      "构建": 18,
+      "空行": 4,
+      "注释": 3
+     },
+     "spans": [
+      [
+       1,
+       25
+      ]
+     ],
+     "trace_hash": "f6c0bc8ffb1666ad0df6355f942ff62fa32a716488e90f0541548b00b05eb11c"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_host/complex_abs.cpp",
+     "sha256": "413a3e20aed5f9edc46717eb334bd8defa58b6744985fc8d4401ab1723d7f5c7",
+     "lines": 120,
+     "roles": {
+      "注释": 12,
+      "预处理": 4,
+      "空行": 10,
+      "声明或表达式": 44,
+      "操作": 37,
+      "结构": 13
+     },
+     "spans": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       94
+      ],
+      [
+       95,
+       104
+      ],
+      [
+       105,
+       117
+      ],
+      [
+       118,
+       120
+      ]
+     ],
+     "trace_hash": "3daf8c9eae5e9d9d87310e34e0c379b38129b506d3f4d793d2aad837c252f6c9"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/CMakeLists.txt",
+     "sha256": "82aad880f308a3aa660d7035fb6a403de3770e7bd79e858e2e25c7cbe319aa0c",
+     "lines": 15,
+     "roles": {
+      "注释": 3,
+      "构建": 10,
+      "空行": 2
+     },
+     "spans": [
+      [
+       1,
+       15
+      ]
+     ],
+     "trace_hash": "6b6760a08a262cec63a6ea89a07691ae769e7e88d2b44742f178a218f0712888"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/complex_abs.cpp",
+     "sha256": "57b76e4e76a2f3b425da6ef6ecc2fdbd9a9000b52cdcc9e72759a589d4e74381",
+     "lines": 311,
+     "roles": {
+      "预处理": 4,
+      "空行": 19,
+      "操作": 155,
+      "声明或表达式": 93,
+      "注释": 10,
+      "结构": 30
+     },
+     "spans": [
+      [
+       1,
+       15
+      ],
+      [
+       16,
+       35
+      ],
+      [
+       36,
+       37
+      ],
+      [
+       38,
+       47
+      ],
+      [
+       48,
+       49
+      ],
+      [
+       50,
+       79
+      ],
+      [
+       80,
+       82
+      ],
+      [
+       83,
+       114
+      ],
+      [
+       115,
+       117
+      ],
+      [
+       118,
+       156
+      ],
+      [
+       157,
+       159
+      ],
+      [
+       160,
+       209
+      ],
+      [
+       210,
+       212
+      ],
+      [
+       213,
+       246
+      ],
+      [
+       247,
+       247
+      ],
+      [
+       248,
+       278
+      ],
+      [
+       279,
+       280
+      ],
+      [
+       281,
+       281
+      ],
+      [
+       282,
+       311
+      ]
+     ],
+     "trace_hash": "a8832630149adf48b68364c068081afcbab4d4297341934d314146521928f3a5"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/complex_abs_tiling.h",
+     "sha256": "bb568da02358f27d4ae3a363e6cc87eaaeea800dda1d120afc5a4ce9b673bc8d",
+     "lines": 9,
+     "roles": {
+      "预处理": 2,
+      "空行": 2,
+      "声明或表达式": 4,
+      "结构": 1
+     },
+     "spans": [
+      [
+       1,
+       9
+      ]
+     ],
+     "trace_hash": "9238563f93feb7a81274bdcfa877cc5bc14df0bd87739cee2e230d418ff4e3ec"
+    },
+    {
+     "path": "extracted/ComplexAbs/rank3_submission_1757502/code/op_kernel/tiling_key_complex_abs.h",
+     "sha256": "3d55528ac65c12cb42dd118ee5499e34d849888c80bb7ce8030a3ee9e05905df",
+     "lines": 16,
+     "roles": {
+      "预处理": 2,
+      "空行": 3,
+      "操作": 9,
+      "结构": 2
+     },
+     "spans": [
+      [
+       1,
+       16
+      ]
+     ],
+     "trace_hash": "7a82676fbffcaadd36466cc5c885d5bcc6f76c702a30a046ed3e9015deb882a6"
+    }
+   ]
+  }
+ ]
+}
